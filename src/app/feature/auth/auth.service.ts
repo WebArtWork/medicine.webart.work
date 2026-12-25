@@ -4,8 +4,8 @@ import type { User } from 'firebase/auth';
 import { AccountService } from '../account/account.service';
 import { FirebaseService } from '../firebase/firebase.service';
 
-/** Progress kept in the browser (daily, rating and pawns, puzzle practice, review queue, theory lessons); removed with the account. */
-const LOCAL_PROGRESS_KEYS = ['wawchess_daily', 'wawchess_progress', 'wawchess_quiz', 'wawchess_review', 'wawchess_theory'];
+/** Progress kept in the browser: studied theories, practice results and the World. Removed with the account. */
+const LOCAL_PROGRESS_KEYS = ['medicine_theory', 'medicine_progress', 'medicine_world'];
 
 /** Google and Apple sign-in through Firebase Auth. */
 @Service()
@@ -23,7 +23,10 @@ export class AuthService {
 	 * Only the first check is awaited; later calls read the live `user` signal.
 	 */
 	async whenReady(): Promise<User | null> {
-		this._ready ??= this._restore();
+		this._ready ??= this._restore().catch((error: unknown) => {
+			console.warn('Could not restore the sign-in session.', error);
+			this.user.set(null);
+		});
 		await this._ready;
 		return this.user() ?? null;
 	}
@@ -71,7 +74,14 @@ export class AuthService {
 		const user = auth?.currentUser;
 		if (!user) throw new Error('Not signed in.');
 
-		const { deleteUser, GoogleAuthProvider, OAuthProvider, reauthenticateWithCredential, reauthenticateWithPopup, revokeAccessToken } = await import('firebase/auth');
+		const {
+			deleteUser,
+			GoogleAuthProvider,
+			OAuthProvider,
+			reauthenticateWithCredential,
+			reauthenticateWithPopup,
+			revokeAccessToken,
+		} = await import('firebase/auth');
 		const isApple = user.providerData.some((info) => info.providerId === 'apple.com');
 		if (isApple) {
 			let token: string | undefined;
@@ -99,9 +109,14 @@ export class AuthService {
 			import('@capacitor-firebase/authentication'),
 			import('firebase/auth'),
 		]);
-		const { credential } = await FirebaseAuthentication.signInWithApple({ skipNativeAuth: true });
+		const { credential } = await FirebaseAuthentication.signInWithApple({
+			skipNativeAuth: true,
+		});
 		if (!credential?.idToken) throw new Error('Apple did not return a token.');
-		return new OAuthProvider('apple.com').credential({ idToken: credential.idToken, rawNonce: credential.nonce });
+		return new OAuthProvider('apple.com').credential({
+			idToken: credential.idToken,
+			rawNonce: credential.nonce,
+		});
 	}
 
 	private async _appleProvider() {

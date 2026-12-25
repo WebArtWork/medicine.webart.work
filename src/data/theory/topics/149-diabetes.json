@@ -1,0 +1,52 @@
+{
+	"n": 149,
+	"slug": "149-diabetes",
+	"title": {
+		"en": "Diabetes",
+		"ua": "Цукровий діабет"
+	},
+	"short": {
+		"en": "Diabetes is a disease in which the level of glucose in the blood stays too high, because the body makes too little insulin or its cells respond poorly to it. Insulin is the hormone that helps cells take up glucose. In type 1 the body hardly makes insulin, while type 2 begins with a poor response to it. For example, constant thirst and frequent urination are a reason to see a doctor and check blood glucose.",
+		"ua": "Цукровий діабет: хвороба, за якої рівень глюкози в крові тривало залишається зависоким, бо організм виробляє замало інсуліну або клітини погано на нього реагують. Інсулін є гормоном, що допомагає клітинам засвоювати глюкозу. При діабеті 1 типу інсулін майже не виробляється, а 2 тип починається зі слабкої відповіді на нього. Наприклад, постійна спрага й часте сечовиділення є приводом піти до лікаря та перевірити глюкозу крові."
+	},
+	"labels": {
+		"en": [
+			"Why it matters",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Навіщо це знати",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "Diabetes is a common disease that lasts for a long time. High glucose gradually damages vessels and nerves, and people may not notice it for years. A person with diabetes may also suddenly get too little glucose in the blood, and people nearby can help. So it is worth knowing both how the disease works and what a dangerous fall of glucose looks like.",
+			"rules": "After a meal glucose passes from the intestine into the blood. In response, beta cells of the pancreas release insulin. It helps glucose enter muscle and fat cells and helps the liver store it as glycogen, so the level in the blood falls. In diabetes this control fails. Glucose stays in the blood while cells lack it as a source of energy. When there is very much of it, the kidneys cannot take all of it back, and it appears in urine. Glucose in urine pulls water with it, so a person passes a lot of urine, loses water and feels thirsty.",
+			"method": "Hyperglycemia is a high level of glucose in the blood, hypoglycemia a low level. Type 1: the immune system destroys the beta cells, there is almost no insulin, it often begins in childhood or youth, and the person needs insulin. Type 2: tissues respond poorly to insulin (insulin resistance), and later the pancreas cannot make enough. It is the most common type, and its risk is raised by excess body weight, low physical activity, heredity and age. Gestational diabetes is first found during pregnancy. Common symptoms: thirst, frequent urination, tiredness, blurred vision, slow healing of wounds; in type 1 also fast weight loss. Possible damage over years: vessels of the heart and brain, kidneys, the retina, nerves and feet. Signs of hypoglycemia in order No. 441 of the Ministry of Health of Ukraine: sudden disturbance of consciousness (dizziness, fainting) and unusual behavior: mood swings, aggression, confusion, loss of concentration, a state that looks like alcohol intoxication.",
+			"example": "To compare the types, answer three questions: is there insulin, how do cells respond to it, and when does the disease usually begin. For hypoglycemia follow order No. 441: make sure it is safe, calm the person and explain your actions, call emergency medical help. If the person is conscious and able to swallow, give glucose or dextrose tablets (15 to 20 grams). Without tablets give food with a similar amount of glucose: sweets, a lump of sugar, half a glass of sweet warm tea or juice. If the signs have not gone after 15 minutes, give glucose again. If the person feels better, encourage them to eat. Call again if they get worse and tell the team about possible causes. If they lose consciousness, move to the steps for cardiac arrest.",
+			"mistakes": "A person has constant thirst, passes urine often, and a test shows glucose in the urine. Why is there thirst? Step 1: the glucose level in the blood is very high. Step 2: the kidneys cannot take all the filtered glucose back. Step 3: glucose left in the urine holds water. Step 4: the body loses water, so thirst appears. A doctor confirms the diagnosis with blood tests. Try it: which hormone lowers blood glucose? (Answer: insulin.)",
+			"practice": "Symptoms and test results are judged by a doctor, and in an emergency call 103 or 112. Type 2 diabetes can go without symptoms for a long time. It is wrong to think that diabetes comes only from eating sweets: heredity, immunity, weight and activity matter. It is also wrong to think that only type 2 occurs in adults or only type 1 in young people. Never give food or drink to a person who is unconscious or cannot swallow. Reading this does not replace a practical first aid course.",
+			"related": "Hormones and endocrine glands (#95); Homeostasis and feedback (#4); Kidneys and urine (#51)"
+		},
+		"ua": {
+			"idea": "Цукровий діабет є поширеною хворобою, що триває роками. Високий рівень глюкози поступово пошкоджує судини й нерви, а людина може довго цього не помічати. У людини з діабетом глюкоза крові може також раптово впасти, і тоді допомогти здатні ті, хто поруч. Тому варто знати, як діє ця хвороба і як виглядає небезпечне зниження глюкози.",
+			"rules": "Після їжі глюкоза з кишки надходить у кров. У відповідь бета-клітини підшлункової залози виділяють інсулін. Він допомагає глюкозі потрапити в клітини м’язів і жирової тканини, а печінці відкласти її у вигляді глікогену, тож рівень у крові знижується. При діабеті це регулювання порушене. Глюкоза лишається в крові, а клітинам її бракує як джерела енергії. Коли її дуже багато, нирки не можуть повернути всю глюкозу назад у кров, і вона з’являється в сечі. Глюкоза в сечі утримує за собою воду, тому людина виділяє багато сечі, втрачає воду й відчуває спрагу.",
+			"method": "Гіперглікемія: високий рівень глюкози в крові, гіпоглікемія: низький. Діабет 1 типу: імунна система руйнує бета-клітини, інсуліну майже немає, хвороба часто починається в дитинстві чи юності, і людині потрібен інсулін. Діабет 2 типу: тканини погано реагують на інсулін (інсулінорезистентність), а згодом залоза не виробляє його достатньо. Це найпоширеніший тип, і ризик підвищують надмірна маса тіла, мала рухливість, спадковість і вік. Гестаційний діабет уперше виявляють під час вагітності. Часті симптоми: спрага, часте сечовиділення, втома, нечіткий зір, повільне загоєння ран; при 1 типі також швидка втрата маси тіла. Можливі наслідки за роки: ураження судин серця й мозку, нирок, сітківки, нервів і стоп. Ознаки гіпоглікемії за наказом МОЗ № 441: раптове порушення свідомості (запаморочення, непритомність) і незвична поведінка: перепади настрою, агресія, розгубленість, втрата концентрації, стан, схожий на алкогольне сп’яніння.",
+			"example": "Щоб порівняти типи, дайте відповідь на три запитання: чи є інсулін, як на нього реагують клітини і коли хвороба зазвичай починається. При гіпоглікемії дійте за наказом № 441: переконайтеся, що безпечно, заспокойте людину й поясніть свої дії, викличте екстрену медичну допомогу. Якщо людина притомна й може ковтати, дайте таблетки глюкози або декстрози (15–20 грамів). Коли таблеток немає, дайте продукти з такою самою кількістю глюкози: цукерки, кубик цукру, півсклянки солодкого теплого чаю чи соку. Якщо ознаки не зникли через 15 хвилин, дайте глюкозу ще раз. Якщо людині стало краще, заохотьте її поїсти. За погіршення телефонуйте повторно й розкажіть бригаді про можливі причини. Якщо людина знепритомніла, переходьте до порядку дій при зупинці кровообігу.",
+			"mistakes": "Людина постійно відчуває спрагу, часто виділяє сечу, а аналіз показує глюкозу в сечі. Чому виникає спрага? Крок 1: рівень глюкози в крові дуже високий. Крок 2: нирки не можуть повернути в кров усю відфільтровану глюкозу. Крок 3: глюкоза, що лишилася в сечі, утримує воду. Крок 4: організм втрачає воду, і з’являється спрага. Діагноз підтверджує лікар за аналізами крові. Спробуйте самі: який гормон знижує рівень глюкози в крові? (Відповідь: інсулін.)",
+			"practice": "Симптоми й результати аналізів оцінює лікар, а в невідкладному стані телефонуйте 103 або 112. Діабет 2 типу може довго не давати симптомів. Помилково вважати, що діабет виникає лише від солодкого: мають значення спадковість, імунітет, маса тіла та рухливість. Так само помилково думати, що в дорослих буває тільки 2 тип, а в молодих тільки 1. Ніколи не давайте їжу чи напої людині, яка непритомна або не може ковтати. Читання не замінює практичного курсу домедичної допомоги.",
+			"related": "Гормони та ендокринні залози (#95); Гомеостаз і зворотний зв’язок (#4); Нирки та утворення сечі (#51)"
+		}
+	}
+}

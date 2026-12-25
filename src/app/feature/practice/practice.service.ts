@@ -1,101 +1,82 @@
 import { isPlatformBrowser } from '@angular/common';
-import { inject, PLATFORM_ID, Service, signal } from '@angular/core';
-import { PAWNS } from '../progress/progress.const';
-import { Award, ProgressService } from '../progress/progress.service';
+import { afterNextRender, computed, inject, PLATFORM_ID, Service, signal } from '@angular/core';
+import { currentStreak, dueMistakes, emptyProgress, Problem, Progress, rankOf, recordAnswer, Verdict } from '@wawjs/edu-practice';
+import { BANK } from './practice.bank';
+import { RANKS } from './practice.const';
 
-/** Still the old key, so stats saved before the rename carry over. */
-const STORAGE_KEY = 'wawchess_quiz';
-/** Puzzles kept in the "recent" strip and history. */
-const RECENT = 30;
-/** Search windows around the rating, widened until a fresh puzzle is found. */
-const WINDOWS = [100, 200, 400, 800];
+const STORAGE_KEY = 'medicine_progress';
 
-export interface PracticeResult {
-	id: string;
-	solved: boolean;
-}
-
-export interface PracticeStats {
-	played: number;
-	solved: number;
-	streak: number;
-	bestStreak: number;
-	/** Ids of every rated puzzle, so none comes back. */
-	seen: string[];
-	recent: PracticeResult[];
-}
-
-const EMPTY: PracticeStats = {
-	played: 0,
-	solved: 0,
-	streak: 0,
-	bestStreak: 0,
-	seen: [],
-	recent: [],
-};
-
-/**
- * Puzzle practice history (Mate in 1, Mate in 3, Tactics), kept in the browser like the daily results. The rating and pawns are the
- * player's progress, shared with every other puzzle (see ProgressService).
- */
+/** The learner's rating, xp, streak and missed problems, kept in the browser. */
 @Service()
 export class PracticeService {
 	private readonly _isBrowser = isPlatformBrowser(inject(PLATFORM_ID));
-	private readonly _progress = inject(ProgressService);
-	readonly stats = signal<PracticeStats>(this._load());
+	/** Empty until the first render, like on the prerendered page: otherwise hydration would not match. */
+	private readonly _state = signal<Progress>(emptyProgress());
 
-	/** A fresh puzzle near the player's rating, widening the window when none is left. */
-	pick<T extends { id: string; rating: number }>(puzzles: T[], excludeId?: string): T | null {
-		const { rating } = this._progress.progress();
-		const seen = new Set(this.stats().seen);
-		const fresh = (puzzle: T) => !seen.has(puzzle.id) && !this._progress.has(puzzle.id);
-		let pool = puzzles.filter((puzzle) => fresh(puzzle) && puzzle.id !== excludeId);
-		// every puzzle played: start over rather than stop
-		if (!pool.length) pool = puzzles.filter((puzzle) => puzzle.id !== excludeId);
-		for (const window of WINDOWS) {
-			const near = pool.filter((puzzle) => Math.abs(puzzle.rating - rating) <= window);
-			if (near.length) return near[Math.floor(Math.random() * near.length)];
-		}
-		return pool.length ? pool[Math.floor(Math.random() * pool.length)] : null;
+	readonly rating = computed(() => this._state().rating);
+	readonly answered = computed(() => this._state().answered);
+	readonly xp = computed(() => this._state().xp);
+	/** Follows the rating: it goes up with solved problems and down with missed ones. */
+	readonly rank = computed(() => rankOf(RANKS, this._state().rating));
+	readonly topics = computed(() => this._state().topics);
+	readonly mistakes = computed(() => this._state().mistakes);
+	constructor() {
+		afterNextRender(() => this._state.set(this._load()));
 	}
 
-	/** Records a first attempt; returns what it earned, null when the puzzle earned before. */
-	record(puzzle: { id: string; rating: number }, solved: boolean): Award | null {
-		const award = this._progress.complete({
-			key: puzzle.id,
-			rated: { rating: puzzle.rating, score: solved ? 1 : 0 },
-			pawns: solved ? PAWNS.puzzleSolved : PAWNS.puzzle,
-		});
-		const stats = this.stats();
-		const streak = solved ? stats.streak + 1 : 0;
-		this._save({
-			played: stats.played + 1,
-			solved: stats.solved + (solved ? 1 : 0),
-			streak,
-			bestStreak: Math.max(stats.bestStreak, streak),
-			seen: [...stats.seen.filter((id) => id !== puzzle.id), puzzle.id],
-			recent: [...stats.recent, { id: puzzle.id, solved }].slice(-RECENT),
-		});
-		return award;
+	// the streak and the due mistakes also change with time, so they are not computed signals
+	streak(): number {
+		return currentStreak(this._state());
 	}
 
-	private _save(stats: PracticeStats) {
-		this.stats.set(stats);
-		if (!this._isBrowser) return;
-		try {
-			localStorage.setItem(STORAGE_KEY, JSON.stringify(stats));
-		} catch {
-			/* storage unavailable */
-		}
+	/** How many missed problems are due to be asked again now. */
+	dueCount(): number {
+		return this._due().length;
 	}
 
-	private _load(): PracticeStats {
-		if (!this._isBrowser) return { ...EMPTY };
+	/** Rebuilds a problem from its id (`template:seed`); null for an id of a template that no longer exists. */
+	build(id: string): Problem | null {
+		return BANK.build(id);
+	}
+
+	/**
+	 * The next problem: from one topic (a group id), from the whole programme ('mixed') or from the
+	 * missed ones that are due ('review'). New problems are picked near the learner's rating.
+	 */
+	next(scope: string, avoid: string[] = []): Problem | null {
+		if (scope !== 'review') return BANK.pick(scope, this._state().rating, avoid);
+		const due = this._due().find((item) => !avoid.includes(item.id));
+		return due ? this.build(due.id) : null;
+	}
+
+	/** Records an answer: rating, xp, streak, topic totals and the missed-problem queue. */
+	record(problem: Problem, verdict: Verdict, fromReview = false): void {
+		if (verdict.unreadable) return;
+		const state = recordAnswer(this._state(), problem, verdict, { review: fromReview });
+		this._state.set(state);
+		this._save(state);
+	}
+
+	/** Leaves out mistakes whose question is gone from the app. */
+	private _due() {
+		return dueMistakes(this._state()).filter((item) => this.build(item.id));
+	}
+
+	private _load(): Progress {
 		try {
 			const raw = localStorage.getItem(STORAGE_KEY);
-			return raw ? { ...EMPTY, ...(JSON.parse(raw) as Partial<PracticeStats>) } : { ...EMPTY };
+			return raw ? { ...emptyProgress(), ...(JSON.parse(raw) as Partial<Progress>) } : emptyProgress();
 		} catch {
-			return { ...EMPTY };
+			return emptyProgress();
+		}
+	}
+
+	private _save(state: Progress): void {
+		if (!this._isBrowser) return;
+		try {
+			localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+		} catch {
+			// storage full or blocked: progress lasts for this visit only
 		}
 	}
 }

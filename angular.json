@@ -53,30 +53,12 @@
 							},
 							{
 								"glob": "**/*.json",
-								"input": "src/data/game/app",
-								"output": "/game/"
-							},
-							{
-								"glob": "stockfish-18-lite-single.{js,wasm}",
-								"input": "node_modules/stockfish/bin",
-								"output": "/stockfish/"
-							},
-							{
-								"glob": "Copying.txt",
-								"input": "node_modules/stockfish",
-								"output": "/stockfish/"
-							},
-							{
-								"glob": "**/*.json",
 								"input": "src/i18n",
 								"output": "/i18n/"
 							}
 						],
 						"styles": [
 							"node_modules/@wawjs/ngx-ui/styles.css",
-							"node_modules/@lichess-org/chessground/assets/chessground.base.css",
-							"node_modules/@lichess-org/chessground/assets/chessground.brown.css",
-							"node_modules/@lichess-org/chessground/assets/chessground.cburnett.css",
 							"node_modules/@fontsource-variable/inter/index.css",
 							"node_modules/@fontsource-variable/inter-tight/index.css",
 							"src/styles.scss"
@@ -134,32 +116,6 @@
 						}
 					},
 					"defaultConfiguration": "development"
-				}
-			}
-		},
-		"ngx-default": {
-			"projectType": "library",
-			"root": "projects/ngx-default",
-			"sourceRoot": "projects/ngx-default/src",
-			"prefix": "default",
-			"architect": {
-				"build": {
-					"builder": "@angular/build:ng-packagr",
-					"configurations": {
-						"production": {
-							"tsConfig": "projects/ngx-default/tsconfig.lib.prod.json"
-						},
-						"development": {
-							"tsConfig": "projects/ngx-default/tsconfig.lib.json"
-						}
-					},
-					"defaultConfiguration": "production"
-				},
-				"test": {
-					"builder": "@angular/build:unit-test",
-					"options": {
-						"tsConfig": "projects/ngx-default/tsconfig.spec.json"
-					}
 				}
 			}
 		}

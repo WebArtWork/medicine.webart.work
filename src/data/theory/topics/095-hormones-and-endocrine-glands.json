@@ -1,0 +1,52 @@
+{
+	"n": 95,
+	"slug": "095-hormones-and-endocrine-glands",
+	"title": {
+		"en": "Hormones and endocrine glands",
+		"ua": "Гормони та ендокринні залози"
+	},
+	"short": {
+		"en": "Hormones are biologically active substances that cells and glands release into the blood to control the work of organs. A hormone travels all over the body but acts only on cells that have receptors for it. Endocrine glands have no ducts. For example, after a meal the glucose level in the blood rises, the pancreas releases insulin, cells take up glucose and its level falls. Hormonal control is usually slower than nervous control, but it can act for longer.",
+		"ua": "Гормони: біологічно активні речовини, які клітини й залози виділяють у кров, щоб керувати роботою органів. Гормон поширюється по всьому тілу, але діє лише на клітини, що мають до нього рецептори. Ендокринні залози не мають вивідних проток. Наприклад, після їди рівень глюкози в крові зростає, підшлункова залоза виділяє інсулін, клітини поглинають глюкозу, і її рівень знижується. Гормональна регуляція зазвичай повільніша за нервову, але може діяти довше."
+	},
+	"labels": {
+		"en": [
+			"Why it matters",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Навіщо це знати",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "Hormones affect growth, metabolism, the response to stress, water balance and reproduction. Too little or too much of a hormone causes illness, so doctors measure hormone levels. The word \"hormone\" was introduced by the British physiologist Ernest Starling in 1905. In 1921 Frederick Banting and Charles Best in Toronto obtained insulin, which changed the fate of people with diabetes. This topic links biology with everyday experience: hunger, sleep, growing up and excitement before an exam.",
+			"rules": "A gland releases a hormone into the blood, the blood carries it to all tissues, and a target cell recognizes it with a receptor. The amount of a hormone is controlled by feedback. The hypothalamus signals the pituitary gland, the pituitary releases a hormone that stimulates another gland, and that gland releases its own hormone. When there is enough of it, the hypothalamus and pituitary reduce their signals. This is negative feedback. Hormones act in very small amounts. After doing their work they are broken down or removed from the body, so the gland has to keep adjusting their release.",
+			"method": "Exocrine glands have ducts, endocrine glands do not; the pancreas and sex glands are mixed. The pituitary releases growth hormone and hormones that control other glands. The thyroid makes thyroxine, which speeds up metabolism and needs iodine. The parathyroid glands raise the calcium level in the blood. The adrenal cortex makes cortisol and aldosterone, the adrenal medulla adrenaline. The islets of the pancreas make insulin, which lowers blood glucose, and glucagon, which raises it. The testes make testosterone, the ovaries estrogens and progesterone. The pineal gland makes melatonin. In danger adrenaline speeds up the heartbeat and raises blood pressure and glucose. Vasopressin keeps water in the body through the kidneys, and oxytocin makes the uterus contract during childbirth. Too little growth hormone in childhood causes short stature, too much causes gigantism.",
+			"example": "For a task, name the gland, the hormone, the target organ and the effect. Then ask what signal increases or decreases the release. In an axis problem, follow the chain: if the final hormone rises, the signals from above should fall. When there is too little iodine in food, the thyroid gland can become enlarged; this shows how a gland depends on the material for its hormone.",
+			"mistakes": "A healthy person has not eaten for many hours. Which pancreatic hormone increases, and what does it do? Step 1: without food the glucose level tends to fall. Step 2: the islets release more glucagon and less insulin. Step 3: glucagon makes the liver break down glycogen and release glucose. Step 4: the blood glucose level is kept up. Answer: glucagon. Try it: which hormone lets cells take up glucose after a meal? (Answer: insulin.)",
+			"practice": "Do not confuse glucagon, a hormone, with glycogen, a stored carbohydrate. The posterior pituitary does not make its hormones: vasopressin and oxytocin are made in the hypothalamus and released from the pituitary. Not every hormone depends on the pituitary: insulin release is controlled mainly by the glucose level. Hormones are made not only by the classic glands but also by cells of some other organs. Nervous and hormonal control work together. One hormone can act on several organs, and one function, such as the level of glucose, can depend on several hormones at once.",
+			"related": "Homeostasis and feedback (#4); Diabetes (#149); The brain and its parts (#79)"
+		},
+		"ua": {
+			"idea": "Гормони впливають на ріст, обмін речовин, відповідь на стрес, водний баланс і розмноження. Нестача або надлишок гормону спричиняє хвороби, тому лікарі визначають рівень гормонів. Слово «гормон» запровадив британський фізіолог Ернест Старлінг 1905 року. 1921 року Фредерік Бантінг і Чарлз Бест у Торонто отримали інсулін, що змінило долю людей із цукровим діабетом. Ця тема пов’язує біологію з повсякденним досвідом: голодом, сном, дорослішанням і хвилюванням перед іспитом.",
+			"rules": "Залоза виділяє гормон у кров, кров розносить його по всіх тканинах, а клітина-мішень розпізнає його рецептором. Кількість гормону регулюється зворотним зв’язком. Гіпоталамус подає сигнал гіпофізу, гіпофіз виділяє гормон, який стимулює іншу залозу, а та виділяє свій гормон. Коли його достатньо, гіпоталамус і гіпофіз послаблюють сигнали. Це негативний зворотний зв’язок. Гормони діють у дуже малих кількостях. Виконавши завдання, вони руйнуються або виводяться з організму, тому залоза постійно коригує їх виділення.",
+			"method": "Залози зовнішньої секреції мають протоки, внутрішньої не мають; підшлункова та статеві залози є змішаними. Гіпофіз виділяє гормон росту й гормони, що керують іншими залозами. Щитоподібна залоза виробляє тироксин, який прискорює обмін речовин і потребує йоду. Прищитоподібні залози підвищують рівень кальцію в крові. Кора надниркових залоз виробляє кортизол і альдостерон, мозкова речовина адреналін. Острівці підшлункової залози виробляють інсулін, що знижує глюкозу крові, та глюкагон, що її підвищує. Яєчка виробляють тестостерон, яєчники естрогени та прогестерон. Шишкоподібна залоза виробляє мелатонін. Під час небезпеки адреналін прискорює серцебиття, підвищує тиск і рівень глюкози. Вазопресин затримує воду в організмі, діючи на нирки, а окситоцин скорочує матку під час пологів. Нестача гормону росту в дитинстві спричиняє низькорослість, а надлишок гігантизм.",
+			"example": "У завданні назвіть залозу, гормон, орган-мішень і дію. Потім з’ясуйте, який сигнал посилює або послаблює виділення. Розв’язуючи задачу про гіпофізарну вісь, простежте ланцюг: якщо кінцевого гормону стає більше, сигнали згори мають слабшати. Коли в їжі бракує йоду, щитоподібна залоза може збільшуватися: це показує, як залоза залежить від сировини для свого гормону.",
+			"mistakes": "Здорова людина багато годин не їла. Виділення якого гормону підшлункової залози посилюється та що він робить? Крок 1: без їжі рівень глюкози схильний знижуватися. Крок 2: острівці виділяють більше глюкагону й менше інсуліну. Крок 3: глюкагон спонукає печінку розщеплювати глікоген і віддавати глюкозу. Крок 4: рівень глюкози в крові підтримується. Відповідь: глюкагон. Спробуйте самі: який гормон дає клітинам змогу поглинати глюкозу після їди? (Відповідь: інсулін.)",
+			"practice": "Не плутайте гормон глюкагон із запасним вуглеводом глікогеном. Задня частка гіпофіза сама не виробляє гормонів: вазопресин і окситоцин утворюються в гіпоталамусі, а виділяються з гіпофіза. Не кожен гормон залежить від гіпофіза: виділення інсуліну регулює переважно рівень глюкози. Гормони виробляють не лише класичні залози, а й клітини деяких інших органів. Нервова та гормональна регуляція працюють разом. Один гормон може діяти на кілька органів, а один показник, наприклад рівень глюкози, залежати одночасно від кількох гормонів.",
+			"related": "Гомеостаз і зворотний зв’язок (#4); Цукровий діабет (#149); Головний мозок: відділи та функції (#79)"
+		}
+	}
+}

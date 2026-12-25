@@ -2,7 +2,15 @@
 export const CONTACT_EMAIL = 'ceo@webart.work';
 
 /** This app's source code, published under the GPL. */
-export const SOURCE_URL = 'https://github.com/WebArtWork/chess.webart.work';
+export const SOURCE_URL = 'https://github.com/WebArtWork/medicine.webart.work';
+
+/** The EduDB page that sends a private message to the people of this app, with what it is about filled in. */
+export function askUrl(about: Record<'lang' | 'path' | 'title' | 'question', string>): string {
+	const params = new URLSearchParams({ app: 'medicine' });
+	// EduDB keeps the first 300 characters of the title
+	for (const [name, value] of Object.entries(about)) if (value) params.set(name, value.slice(0, 300));
+	return `https://edudb.webart.work/ask/?${params}`;
+}
 
 export interface Credit {
 	name: string;
@@ -18,62 +26,18 @@ export interface Credit {
 /** Third-party work the app ships or shows. The full list of bundled packages is in /3rdpartylicenses.txt. */
 export const CREDITS: Credit[] = [
 	{
-		name: 'Stockfish',
-		use: 'The chess engine that checks your moves and analyzes positions.',
-		author: 'The Stockfish developers',
-		license: 'GPL-3.0',
-		url: 'https://github.com/official-stockfish/Stockfish',
-		licenseUrl: '/stockfish/Copying.txt',
-	},
-	{
-		name: 'stockfish.js',
-		use: 'The build of Stockfish that runs in the browser and the app.',
-		author: 'Nathan Rugg and contributors',
-		license: 'GPL-3.0',
-		url: 'https://github.com/nmrugg/stockfish.js',
-		licenseUrl: '/stockfish/Copying.txt',
-	},
-	{
-		name: 'Chessground',
-		use: 'The chess board.',
-		author: 'Lichess (lichess.org) and contributors',
-		license: 'GPL-3.0-or-later',
-		url: 'https://github.com/lichess-org/chessground',
-	},
-	{
-		name: 'cburnett pieces',
-		use: 'The chess piece images.',
-		author: 'Colin M.L. Burnett',
-		license: 'GPL-2.0-or-later',
-		url: 'https://commons.wikimedia.org/wiki/Category:SVG_chess_pieces',
-	},
-	{
-		name: 'Lichess game database',
-		use: 'The games every puzzle and position comes from.',
-		author: 'Lichess (lichess.org) and its players',
-		license: 'CC0 (public domain)',
-		url: 'https://database.lichess.org',
-	},
-	{
-		name: 'chess.js',
-		use: 'Chess rules and move notation.',
-		author: 'Jeff Hlywa and contributors',
-		license: 'BSD-2-Clause',
-		url: 'https://github.com/jhlywa/chess.js',
-	},
-	{
-		name: 'Solar icons',
-		use: 'Icons in the light theme.',
-		author: '480 Design',
-		license: 'CC BY 4.0',
-		url: 'https://www.figma.com/community/file/1166831539721848736',
-	},
-	{
 		name: 'Iconoir',
-		use: 'Icons in the dark theme.',
+		use: 'Interface icons.',
 		author: 'Luca Burgio and contributors',
 		license: 'MIT',
 		url: 'https://iconoir.com',
+	},
+	{
+		name: 'Geist',
+		use: 'Light theme typography, bundled through Fontsource.',
+		author: 'Vercel and contributors',
+		license: 'SIL Open Font License 1.1',
+		url: 'https://vercel.com/font',
 	},
 	{
 		name: 'Inter and Inter Tight',
@@ -95,13 +59,6 @@ export const CREDITS: Credit[] = [
 		author: 'Google',
 		license: 'Apache-2.0',
 		url: 'https://github.com/firebase/firebase-js-sdk',
-	},
-	{
-		name: 'Capacitor',
-		use: 'The iOS and Android apps.',
-		author: 'Ionic',
-		license: 'MIT',
-		url: 'https://capacitorjs.com',
 	},
 	{
 		name: 'Tailwind CSS',

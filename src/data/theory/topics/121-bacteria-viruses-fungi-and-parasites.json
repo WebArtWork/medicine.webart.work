@@ -1,0 +1,52 @@
+{
+	"n": 121,
+	"slug": "121-bacteria-viruses-fungi-and-parasites",
+	"title": {
+		"en": "Bacteria, viruses, fungi and parasites",
+		"ua": "Бактерії, віруси, гриби та паразити"
+	},
+	"short": {
+		"en": "Infections are caused by different pathogens. A bacterium is a single cell without a nucleus. A virus is not a cell: it multiplies only inside a living cell. Fungi are organisms whose cells have a nucleus, and the parasites studied in medicine include protozoa, worms, lice and mites. The difference matters for treatment: a medicine that kills bacteria, an antibiotic, does not act on the influenza virus. So the pathogen has to be known.",
+		"ua": "Інфекції спричиняють різні збудники. Бактерія є однією клітиною без ядра. Вірус не є клітиною: він розмножується лише всередині живої клітини. Гриби мають клітини з ядром, а серед паразитів, яких вивчає медицина, є найпростіші, черви, воші та кліщі. Ця різниця важлива для лікування: антибіотик, що знищує бактерії, не діє на вірус грипу. Тому треба знати, хто саме спричинив хворобу."
+	},
+	"labels": {
+		"en": [
+			"Why it matters",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Навіщо це знати",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "Similar complaints, such as fever, cough or diarrhea, can be caused by quite different pathogens. They are built differently, so different medicines act on them and different measures stop them. Knowing the main groups helps to understand why a doctor orders a test, why an antibiotic is useless against a cold and why washing hands protects against many infections at once. The group of the pathogen also determines which samples are taken for testing and what is looked for in them.",
+			"rules": "A pathogen is an organism or particle that can cause disease. Bacteria are cells without a nucleus, or prokaryotes: their DNA lies in the cytoplasm. Most have a cell wall made of murein (peptidoglycan) and their own ribosomes, and they multiply by dividing in two. A virus consists of genetic material, DNA or RNA, in a protein coat, and some viruses also have an outer lipid envelope. It has no ribosomes and no metabolism of its own, so the host cell makes new viral particles. Fungi are eukaryotes, their cells have a nucleus and a wall that contains chitin. A parasite lives at the expense of a host and harms it. So each group has its own weak points that medicines can target. Most viruses are far smaller than bacteria and cannot be seen with an ordinary light microscope.",
+			"method": "Bacterial diseases: tuberculosis, tetanus, salmonellosis. Viral diseases: influenza, measles, COVID-19, hepatitis B. Fungal diseases: thrush (candidiasis) and ringworm of the skin. Protozoa are single-celled eukaryotes: the malaria plasmodium and Giardia. Worms (helminths) are multicellular animals: roundworms and pinworms. External parasites live on or in the skin: lice and the scabies mite. Microbiota is the community of microbes that live on and in us. Many of them are useful: in the gut they help to digest some substances and crowd out harmful microbes. Antibiotics act on bacteria, antiviral drugs on certain viruses, antifungal drugs on fungi, antiparasitic drugs on parasites.",
+			"example": "To identify the group of a pathogen, ask questions in turn. Is it a cell? If not, it is a virus. Does the cell have a nucleus? If not, it is a bacterium. If there is a nucleus, find out whether it is a fungus, a single-celled protozoan or a multicellular animal. Then link the group to its treatment: a medicine acts on a structure or process that the pathogen has.",
+			"mistakes": "Under ideal conditions a bacterium divides every 20 minutes. There were 100 cells. How many will there be after 1 hour if none dies? One hour holds three divisions of 20 minutes each. The number doubles each time: 200, 400, 800. So the answer is 100 × 2³ = 800. A virus does not multiply like this: it does not divide but is assembled inside a cell. Try it: how many cells will there be after 2 hours? (Answer: 6400.)",
+			"practice": "Division with no losses lasts only a short time: food runs out, waste builds up and the body’s defenses act. Not every microbe is harmful, and some live on us and cause disease only when defenses weaken. Common mistakes are to call every pathogen a germ and treat them all alike, to think that viruses are tiny bacteria, and to expect an antibiotic to help against viral influenza. The pathogen can rarely be named from complaints alone: a doctor decides, often after tests.",
+			"related": "Antibiotics and resistance (#129); How infections spread (#125); Innate and adaptive immunity (#107)"
+		},
+		"ua": {
+			"idea": "Схожі скарги, як-от гарячку, кашель чи пронос, можуть спричиняти зовсім різні збудники. Вони по-різному побудовані, тому на них діють різні ліки й зупиняють їх різні заходи. Знання основних груп допомагає зрозуміти, навіщо лікар призначає аналіз, чому антибіотик не допомагає від застуди та чому миття рук захищає відразу від багатьох інфекцій. Крім того, від групи збудника залежить, які зразки беруть на аналіз і що в них шукають.",
+			"rules": "Збудником називають організм або частинку, здатні спричинити хворобу. Бактерії є клітинами без ядра, тобто прокаріотами: їхня ДНК лежить у цитоплазмі. Більшість має клітинну стінку з муреїну (пептидоглікану) та власні рибосоми й розмножується поділом навпіл. Вірус складається з генетичного матеріалу, ДНК або РНК, у білковій оболонці, а деякі віруси мають ще зовнішню ліпідну оболонку. Він не має рибосом і власного обміну речовин, тому нові вірусні частинки виготовляє клітина хазяїна. Гриби є еукаріотами: їхні клітини мають ядро та стінку, що містить хітин. Паразит живе коштом хазяїна й шкодить йому. Тому кожна група має свої слабкі місця, на які можуть бути спрямовані ліки. За розмірами віруси здебільшого набагато менші за бактерії, і їх не видно у звичайний світловий мікроскоп.",
+			"method": "Бактеріальні хвороби: туберкульоз, правець, сальмонельоз. Вірусні хвороби: грип, кір, COVID-19, гепатит B. Грибкові хвороби: молочниця (кандидоз) і грибкові ураження шкіри, наприклад стригучий лишай. Найпростіші є одноклітинними еукаріотами: малярійний плазмодій і лямблія. Черви (гельмінти) є багатоклітинними тваринами: аскарида та гострик. Зовнішні паразити живуть на шкірі або в ній: воші та коростяний кліщ. Мікробіота є спільнотою мікроорганізмів, що живуть на нас і всередині нас. Багато з них корисні: у кишечнику вони допомагають перетравлювати деякі речовини та витісняють шкідливих мікробів. Антибіотики діють на бактерії, противірусні засоби на певні віруси, протигрибкові на гриби, протипаразитарні на паразитів.",
+			"example": "Щоб визначити групу збудника, ставте запитання по черзі. Чи це клітина? Якщо ні, то це вірус. Чи має клітина ядро? Якщо ні, то це бактерія. Якщо ядро є, з’ясуйте, чи це гриб, одноклітинний найпростіший чи багатоклітинна тварина. Потім пов’яжіть групу з лікуванням: ліки діють на структуру чи процес, які є саме в цього збудника.",
+			"mistakes": "За ідеальних умов бактерія ділиться кожні 20 хвилин. Було 100 клітин. Скільки їх стане через 1 годину, якщо жодна не загине? За годину відбудеться три поділи по 20 хвилин. Щоразу кількість подвоюється: 200, 400, 800. Отже, відповідь: 100 × 2³ = 800. Вірус так не розмножується: він не ділиться, а складається всередині клітини. Спробуйте самі: скільки клітин буде через 2 години? (Відповідь: 6400.)",
+			"practice": "Поділ без втрат триває лише недовго: закінчується їжа, накопичуються відходи й діє захист організму. Не кожен мікроб шкідливий, а деякі живуть на нас і спричиняють хворобу лише тоді, коли захист слабшає. Типові помилки: називати всіх збудників мікробами й лікувати однаково, вважати віруси дуже маленькими бактеріями та чекати, що антибіотик допоможе від вірусного грипу. Лише за скаргами назвати збудника вдається рідко: це вирішує лікар, часто після аналізів.",
+			"related": "Антибіотики та стійкість до них (#129); Як передаються інфекції (#125); Імунітет: вроджений і набутий (#107)"
+		}
+	}
+}

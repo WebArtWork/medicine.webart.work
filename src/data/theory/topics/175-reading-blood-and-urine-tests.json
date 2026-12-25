@@ -1,0 +1,52 @@
+{
+	"n": 175,
+	"slug": "175-reading-blood-and-urine-tests",
+	"title": {
+		"en": "Reading blood and urine tests",
+		"ua": "Аналізи крові та сечі: як читати результат"
+	},
+	"short": {
+		"en": "A test result is compared with the reference range: the limits within which most healthy people of a certain group fall. A value outside them does not yet mean disease, and a value inside them does not exclude it. Tests can also be wrong. For example, a false positive result shows a disease that a person does not have. That is why a doctor reads results together with complaints and an examination.",
+		"ua": "Результат аналізу порівнюють з референтними межами: значеннями, в які вкладається більшість здорових людей певної групи. Вихід за них ще не означає хвороби, а значення в межах її не виключає. Аналізи також можуть помилятися. Наприклад, хибнопозитивний результат показує хворобу, якої в людини немає. Тому лікар читає результати разом зі скаргами та оглядом."
+	},
+	"labels": {
+		"en": [
+			"Why it matters",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Навіщо це знати",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "Blood and urine are easy to collect and tell a lot about the body. A student of medicine should understand what a number on a form means and why one result may not be enough. This protects from two mistakes: unnecessary fear because of a small deviation and false calm because of a normal value. Doctors also use repeated tests to see how a disease changes and whether treatment works.",
+			"rules": "A laboratory measures a sample and prints the result with a reference range. The range is usually built from healthy people so that about 95 % of them fall inside it. So about 5 of every 100 healthy people get a value outside it for this measurement. Ranges depend on age, sex, pregnancy, the method and the units, so the range on the same form is used. A test can also be judged by how well it finds sick people and how well it leaves healthy people alone. To measure this, it is tried on people whose condition is already known from a more reliable examination.",
+			"method": "A complete blood count includes hemoglobin, red blood cells, white blood cells and platelets. Low hemoglobin is a sign of anemia; more white cells often accompany infection or inflammation, but not only them. A urine test describes color, clearness, density, protein, glucose, blood cells and bacteria. Noticeable protein or glucose in urine is a reason for further examination. A true positive: a sick person and a positive test. A false positive: a healthy person and a positive test. A true negative: a healthy person and a negative test. A false negative: a sick person and a negative test. Sensitivity is the share of sick people in whom the test is positive. Specificity is the share of healthy people in whom the test is negative.",
+			"example": "When reading a form, look at the units and the range of this laboratory, then at how far the value is from the limit, then at the earlier results. Think about the preparation: whether the person ate, exercised or collected the sample correctly. In tasks about test quality first split everybody into sick and healthy. Sensitivity = positive among the sick : all sick. Specificity = negative among the healthy : all healthy. Multiply by 100 to get percent.",
+			"mistakes": "A test was tried on 200 people. Of them 40 have the disease and 160 do not. The test was positive in 36 of the sick and in 8 of the healthy. Find sensitivity and specificity. Step 1: sensitivity is 36 : 40 = 0.9, that is 90 %. Step 2: 160 − 8 = 152 healthy people had a negative test. Step 3: specificity is 152 : 160 = 0.95, that is 95 %. There are 4 false negative and 8 false positive results. Try it: of 50 sick people the test was positive in 40, and of 100 healthy people negative in 90; find both values. (Answer: 80 % and 90 %.)",
+			"practice": "Sensitivity and specificity do not say by themselves how likely a disease is in one person: this also depends on how common it is in the group tested. Common mistakes are to mix up the two terms, to divide by all the people tested and to compare results in different units. Do not use ranges from a random website for your own form. A doctor judges symptoms and results; if someone becomes seriously ill, do not wait for a test: call 103 or 112.",
+			"related": "Blood and what it does (#11); Kidneys and urine (#51); Clinical thinking: from symptom to diagnosis (#178)"
+		},
+		"ua": {
+			"idea": "Кров і сечу легко взяти на дослідження, а вони багато розповідають про організм. Майбутньому медикові треба розуміти, що означає число на бланку і чому одного результату може бути замало. Це захищає від двох помилок: зайвого страху через невелике відхилення та хибного спокою через нормальне значення. Лікарі також повторюють аналізи, щоб бачити, як змінюється хвороба і чи допомагає лікування.",
+			"rules": "Лабораторія досліджує зразок і друкує результат разом із референтними межами. Їх зазвичай визначають на здорових людях так, щоб приблизно 95 % з них потрапляли всередину. Отже, близько 5 зі 100 здорових людей мають за цим показником значення поза межами. Межі залежать від віку, статі, вагітності, методу та одиниць, тому беруть ті, що вказані на тому самому бланку. Сам тест також оцінюють за тим, наскільки добре він знаходить хворих і не чіпає здорових. Для цього його перевіряють на людях, чий стан уже відомий за надійнішим обстеженням.",
+			"method": "Загальний аналіз крові охоплює гемоглобін, еритроцити, лейкоцити та тромбоцити. Низький гемоглобін є ознакою анемії; збільшення кількості лейкоцитів часто супроводжує інфекцію чи запалення, але не тільки їх. В аналізі сечі описують колір, прозорість, густину, білок, глюкозу, клітини крові та бактерії. Помітна кількість білка чи глюкози в сечі є приводом обстежитися далі. Істиннопозитивний результат: людина хвора і тест позитивний. Хибнопозитивний: людина здорова, а тест позитивний. Істиннонегативний: людина здорова і тест негативний. Хибнонегативний: людина хвора, а тест негативний. Чутливість: частка хворих, у яких тест позитивний. Специфічність: частка здорових, у яких тест негативний.",
+			"example": "Читаючи бланк, подивіться на одиниці та межі саме цієї лабораторії, далі на те, наскільки значення відійшло від межі, і на попередні результати. Згадайте про підготовку: чи людина їла, мала фізичне навантаження, чи правильно зібрала зразок. У задачах про якість тесту спершу поділіть усіх на хворих і здорових. Чутливість = позитивні серед хворих : усі хворі. Специфічність = негативні серед здорових : усі здорові. Щоб отримати відсотки, помножте на 100.",
+			"mistakes": "Тест перевірили на 200 людях. З них 40 мають хворобу, а 160 не мають. Тест був позитивним у 36 хворих і у 8 здорових. Знайдіть чутливість і специфічність. Крок 1: чутливість 36 : 40 = 0,9, тобто 90 %. Крок 2: негативний тест мали 160 − 8 = 152 здорові людини. Крок 3: специфічність 152 : 160 = 0,95, тобто 95 %. Хибнонегативних результатів 4, а хибнопозитивних 8. Спробуйте самі: з 50 хворих тест позитивний у 40, а зі 100 здорових негативний у 90; знайдіть обидва значення. (Відповідь: 80 % і 90 %.)",
+			"practice": "Чутливість і специфічність самі не кажуть, наскільки ймовірна хвороба в конкретної людини: це залежить ще й від того, як часто вона трапляється в групі, яку обстежують. Типові помилки: плутати ці два поняття, ділити на всіх обстежених і порівнювати результати в різних одиницях. Не прикладайте до свого бланка межі з випадкового сайту. Симптоми й результати оцінює лікар; якщо людині стало дуже зле, не чекайте на аналіз: телефонуйте 103 або 112.",
+			"related": "Кров: склад і функції (#11); Нирки та утворення сечі (#51); Клінічне мислення: від симптому до діагнозу (#178)"
+		}
+	}
+}

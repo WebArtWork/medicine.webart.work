@@ -1,0 +1,52 @@
+{
+	"n": 51,
+	"slug": "051-kidneys-and-urine",
+	"title": {
+		"en": "Kidneys and urine",
+		"ua": "Нирки та утворення сечі"
+	},
+	"short": {
+		"en": "The kidneys clean the blood of waste products and keep the right amount of water and salts in the body. Their working unit is the nephron, where urine forms in three processes: filtration, reabsorption and secretion. For example, about 180 liters of primary urine are filtered in a day, but only about 1.5 liters leave the body, because almost all the water returns to the blood.",
+		"ua": "Нирки очищують кров від продуктів обміну та підтримують у тілі потрібну кількість води й солей. Їх робочою одиницею є нефрон, у якому сеча утворюється завдяки трьом процесам: фільтрації, реабсорбції та секреції. Наприклад, за добу фільтрується близько 180 літрів первинної сечі, але з тіла виходить лише близько 1,5 літра, бо майже вся вода повертається в кров."
+	},
+	"labels": {
+		"en": [
+			"Why it matters",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Навіщо це знати",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "Cells constantly produce wastes, and food and drink bring changing amounts of water and salts. The kidneys keep the internal environment steady in spite of this. When they stop working, wastes and excess fluid build up, which is dangerous to life. Urine tests are among the most common tests because they tell something about the kidneys and the whole body.",
+			"rules": "A person usually has two bean-shaped kidneys at the back of the abdomen, at the level of the lower back. Urine flows from each through a ureter to the bladder and leaves through the urethra. Each kidney has about a million nephrons. A nephron begins with a renal corpuscle: a tangle of capillaries, the glomerulus, inside a capsule. Blood pressure pushes water and small molecules into the capsule, while blood cells and large proteins stay in the vessel because they cannot pass the fine filter made by the capillary wall and the capsule. This is filtration, and the fluid formed is primary urine. In the tubules, useful substances and most of the water go back into the blood: reabsorption. Cells of the tubules also add some substances from the blood to the urine: secretion.",
+			"method": "The parts of the nephron are the renal corpuscle, the proximal tubule, the loop of Henle, the distal tubule and the collecting duct. Normally all glucose and amino acids are reabsorbed. Urea, which forms in the liver when amino acids are broken down, is excreted in the urine. Antidiuretic hormone, released by the pituitary gland, increases water reabsorption, so urine becomes more concentrated. Aldosterone, a hormone of the adrenal cortex, keeps sodium in the body and increases the loss of potassium. When blood flow to the kidneys falls, they release renin, which starts a chain of reactions that raises blood pressure. The kidneys also help to keep the acid and base balance, make erythropoietin, which stimulates the formation of red blood cells, and activate vitamin D.",
+			"example": "In a task, follow one substance through the nephron and ask: is it filtered, is it returned, is it added. Then compare its amount in blood plasma, primary urine and final urine. Protein is normally almost absent from primary urine, glucose is present in primary urine but not in final urine, and urea is much more concentrated in final urine. If a task is about a hormone, first decide what it changes: the amount of water or of salts returned to the blood. Then draw a conclusion about the volume and concentration of urine.",
+			"mistakes": "In a day 180 liters of primary urine form and 1.5 liters of urine are excreted. What share of the water volume returns to the blood? Step 1: 180 − 1.5 = 178.5 liters are returned. Step 2: 178.5 : 180 = 0.992. Step 3: this is about 99 %. So the small volume of urine does not mean that little is filtered. Try it: 170 liters are filtered and 1.7 liters excreted; what share returns? (Answer: 99 %.)",
+			"practice": "The volumes are approximate: the amount of urine depends strongly on drinking, sweating and temperature. Students often mix up primary and final urine, or the ureter and the urethra. Antidiuretic hormone is often understood the wrong way round, although the more of it there is, the less urine forms. Another mistake is to think that the kidneys make urea: they only remove it. Glucose or much protein in urine can be a sign of disease, but only a doctor judges a result.",
+			"related": "Homeostasis and feedback (#4); Blood vessels and blood pressure (#17); Hormones and endocrine glands (#95); Reading blood and urine tests (#175)"
+		},
+		"ua": {
+			"idea": "Клітини постійно утворюють продукти обміну, а з їжею та напоями надходять різні кількості води й солей. Попри це нирки підтримують сталість внутрішнього середовища. Коли вони перестають працювати, накопичуються шкідливі речовини та зайва рідина, і це небезпечно для життя. Аналізи сечі належать до найпоширеніших, бо дещо розповідають і про нирки, і про весь організм.",
+			"rules": "У людини зазвичай дві бобоподібні нирки, розташовані біля задньої стінки живота на рівні попереку. Сеча з кожної тече сечоводом до сечового міхура та виходить через сечівник. У кожній нирці близько мільйона нефронів. Нефрон починається нирковим тільцем: це клубочок капілярів усередині капсули. Тиск крові виштовхує воду та малі молекули в капсулу, а клітини крові й великі білки лишаються в судині, бо не проходять крізь тонкий фільтр зі стінки капіляра та капсули. Це фільтрація, а рідину, що утворилася, називають первинною сечею. У канальцях корисні речовини та більша частина води повертаються в кров: це реабсорбція. Клітини канальців також додають у сечу деякі речовини з крові: це секреція.",
+			"method": "Частини нефрона: ниркове тільце, проксимальний звивистий каналець, петля Генле, дистальний каналець; далі сеча надходить у збірну трубочку. Зазвичай уся глюкоза та амінокислоти всмоктуються назад. Сечовина, яка утворюється в печінці під час розщеплення амінокислот, виводиться із сечею. Антидіуретичний гормон, який виділяється з гіпофіза, посилює всмоктування води, тому сеча стає концентрованішою. Альдостерон, гормон кори надниркових залоз, затримує в тілі натрій і посилює виведення калію. Коли кровопостачання нирок знижується, вони виділяють ренін, який запускає ланцюг реакцій, що підвищує артеріальний тиск. Нирки також допомагають підтримувати кислотно-основну рівновагу, утворюють еритропоетин, що стимулює утворення еритроцитів, і активують вітамін D.",
+			"example": "У завданні простежте шлях однієї речовини нефроном і запитайте: чи вона фільтрується, чи повертається, чи додається. Потім порівняйте її вміст у плазмі крові, первинній і вторинній сечі. Білка в первинній сечі зазвичай майже немає, глюкоза є в первинній, але відсутня у вторинній, а сечовина у вторинній сечі значно концентрованіша. Якщо завдання про гормон, спершу визначте, що він змінює: кількість води чи солей, які повертаються в кров. Далі зробіть висновок про об’єм і концентрацію сечі.",
+			"mistakes": "За добу утворюється 180 літрів первинної сечі, а виділяється 1,5 літра вторинної. Яка частка об’єму повертається в кров? Крок 1: повертається 180 − 1,5 = 178,5 літра. Крок 2: 178,5 : 180 = 0,992. Крок 3: це близько 99 %. Отже, малий об’єм сечі не означає, що фільтрується мало. Спробуйте самі: відфільтровано 170 літрів, а виділено 1,7 літра; яка частка повертається? (Відповідь: 99 %.)",
+			"practice": "Об’єми приблизні: кількість сечі дуже залежить від пиття, потовиділення та температури повітря. Учні часто плутають первинну та вторинну сечу, а також сечовід і сечівник. Антидіуретичний гормон часто тлумачать навпаки, хоча що його більше, то менше сечі. Ще одна помилка: вважати, що нирки утворюють сечовину, хоча вони лише виводять її. Глюкоза чи багато білка в сечі можуть бути ознакою хвороби, але результат оцінює тільки лікар.",
+			"related": "Гомеостаз і зворотний зв’язок (#4); Судини й артеріальний тиск (#17); Гормони та ендокринні залози (#95); Аналізи крові та сечі: як читати результат (#175)"
+		}
+	}
+}

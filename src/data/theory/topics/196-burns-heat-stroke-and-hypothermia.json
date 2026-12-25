@@ -1,0 +1,52 @@
+{
+	"n": 196,
+	"slug": "196-burns-heat-stroke-and-hypothermia",
+	"title": {
+		"en": "Burns, heat stroke and hypothermia",
+		"ua": "Опіки, тепловий удар і переохолодження"
+	},
+	"short": {
+		"en": "Burns, heat stroke and hypothermia are harm caused by high or low temperature. First make the place safe and stop the heat or the cold, and call 103 or 112. A small burn is cooled with water at room temperature for at least 20 minutes. A person with heat stroke is cooled, a person with hypothermia is taken into warmth, wet clothes are removed and they are covered.",
+		"ua": "Опіки, тепловий удар і переохолодження є ушкодженнями, які спричиняє дія високої або низької температури. Спершу подбайте про безпеку, припиніть дію жару чи холоду та викличте 103 або 112. Невеликий опік щонайменше 20 хвилин охолоджують водою кімнатної температури. Людину з тепловим ударом охолоджують, а з переохолодженням переносять у тепло, знімають мокрий одяг і вкривають."
+	},
+	"labels": {
+		"en": [
+			"Why it matters",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Навіщо це знати",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "The body works well only in a narrow range of temperature. A flame or boiling water damages tissues, overheating upsets the work of many organs, and cooling slows them down. Correct help in the first minutes limits the harm. The steps here follow Order No. 441 of the Ministry of Health of Ukraine.",
+			"rules": "In all three cases start with safety, stop the harmful temperature, calm the person, call emergency help and watch them until the team arrives. For a burn: remove smoldering clothes if needed and jewelry from the burned area, cool it with water, then put on a clean, dry, sterile gauze dressing that does not press. For heat stroke: move the person to a cool place and cool them. For hypothermia: take them into a warm room, remove cold wet clothes and cover them with a blanket. If the condition gets worse, call the dispatcher again, and tell the team what you know about how it happened.",
+			"method": "Burn degrees: I, redness, swelling and pain; II, blisters with fluid and severe pain; III, the whole thickness of the skin with a dense scab; IV, charring, with muscles, tendons and bones damaged. Cooling lasts at least 20 minutes if the area is no more than 20 % of the body in adults or 10 % in children; with larger burns cover the person with a blanket. Heat stroke: temperature sometimes up to 41 °C, red hot dry skin, irritability, loss of consciousness, fast shallow breathing. Hypothermia: temperature below 35 °C, shivering, slow breathing, pale cold skin, confusion. Cold together with wind or damp, tight or wet clothes and shoes, lying still and alcohol raise the risk of hypothermia and frostbite.",
+			"example": "In heat stroke the inner temperature is measured only with special thermometers and by a trained person. If it is above 40 °C, the whole body is put into water at 18 to 26 °C, with the head above water, until the temperature falls below 39 °C. If immersion is not available, use cold packs, or fans with wet cloths on the body. A conscious person is given plenty to drink. A conscious person with hypothermia gets warm drinks without alcohol.",
+			"mistakes": "A teenager spills boiling water on their forearm. The skin is red and has blisters, and the burned area is small. What should be done? Step 1: check safety and stop the contact with the hot water. Step 2: take off the bracelet. Step 3: call 103 or 112 and cool the burn with room temperature water for at least 20 minutes. Step 4: put on a dry sterile dressing without pressure and leave the blisters whole. Blisters point to degree II. Try it: a person is shivering, confused and in wet clothes on a cold day; name the first actions after safety and the call. (Answer: take them into warmth, remove the wet clothes, cover them.)",
+			"practice": "The procedure for burns does not include ice, ointments or oil, so do not apply them. Do not burst blisters. Do not rub or massage frostbitten parts and do not put a source of heat on them: cover them with dry sterile dressings. Do not give drinks to an unconscious person, and no alcohol to a chilled one. If consciousness is lost, move on to the resuscitation procedure; during resuscitation of a chilled person warm them if possible. A practical course is needed.",
+			"related": "First steps at the scene (#185); CPR and the defibrillator (#187); Homeostasis and feedback (#4)"
+		},
+		"ua": {
+			"idea": "Організм добре працює лише у вузьких межах температури. Полум’я чи окріп ушкоджують тканини, перегрівання порушує роботу багатьох органів, а охолодження сповільнює її. Правильна допомога в перші хвилини зменшує шкоду. Кроки тут подано за наказом МОЗ України № 441.",
+			"rules": "В усіх трьох випадках почніть із безпеки, припиніть шкідливу дію температури, заспокойте людину, викличте екстрену допомогу та наглядайте до приїзду бригади. При опіку: за потреби зніміть тліючий одяг і прикраси з місця опіку, охолодіть його водою та накладіть чисту суху стерильну марлеву пов’язку, яка не тисне. При тепловому ударі: перемістіть людину в прохолодне приміщення й охолоджуйте. При переохолодженні: перемістіть у тепле приміщення, зніміть холодний вологий одяг і вкрийте покривалом. Якщо стан погіршується, зателефонуйте диспетчеру ще раз, а бригаді передайте все, що відомо про обставини події.",
+			"method": "Ступені опіку: I, почервоніння, набряклість і біль; II, пухирі з рідиною та сильний біль; III, ушкоджена вся товща шкіри, утворюється щільний струп; IV, обвуглення з ушкодженням м’язів, сухожиль і кісток. Охолоджують щонайменше 20 хвилин, якщо площа опіку не більша за 20 % тіла в дорослих чи 10 % у дітей; при більших опіках людину накривають покривалом. Тепловий удар: температура інколи до 41 °C, червона гаряча суха шкіра, роздратованість, втрата свідомості, прискорене поверхневе дихання. Переохолодження: температура нижче 35 °C, тремтіння, повільне дихання, бліда холодна шкіра, сплутана свідомість. Ризик переохолодження й відмороження підвищують холод разом із вітром чи вологою, тісний або мокрий одяг і взуття, нерухомість та алкогольне сп’яніння.",
+			"example": "При тепловому ударі внутрішню температуру вимірює лише навчена людина спеціальним термометром. Якщо вона понад 40 °C, людину повністю занурюють у воду 18–26 °C, тримаючи голову над водою, доки температура не стане нижчою за 39 °C. Якщо занурити неможливо, використовують холодові пакети або вентилятори та вологі серветки на тілі. Людині при свідомості дають багато пити. При переохолодженні людині при свідомості дають теплі безалкогольні напої.",
+			"mistakes": "Підліток пролив окріп на передпліччя. Шкіра червона, є пухирі, площа опіку невелика. Що робити? Крок 1: перевірте безпеку та припиніть контакт з окропом. Крок 2: зніміть браслет. Крок 3: викличте 103 або 112 і щонайменше 20 хвилин охолоджуйте опік водою кімнатної температури. Крок 4: накладіть суху стерильну пов’язку без тиску, пухирів не пошкоджуйте. Пухирі вказують на II ступінь. Спробуйте самі: холодного дня людина в мокрому одязі тремтить і плутається; назвіть перші дії після перевірки безпеки та виклику. (Відповідь: перемістити в тепло, зняти мокрий одяг, укрити.)",
+			"practice": "Порядок допомоги при опіках не передбачає льоду, мазей чи олії, тому не наносьте їх. Пухирів не проколюйте. Відморожені ділянки не розтирайте й не масажуйте, не прикладайте до них джерел тепла: накладіть сухі стерильні пов’язки. Непритомним не дають пити, а переохолодженим не дають алкоголю. Якщо людина знепритомніла, переходьте до порядку реанімації; під час реанімації переохолодженого за можливості зігрівають. Потрібен практичний курс.",
+			"related": "Перші дії на місці події (#185); Серцево-легенева реанімація та дефібрилятор (#187); Гомеостаз і зворотний зв’язок (#4)"
+		}
+	}
+}

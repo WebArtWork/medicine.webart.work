@@ -1,38 +1,38 @@
 import { afterNextRender, Component, computed, inject, signal } from '@angular/core';
-import { HubListComponent } from '../../components/hub-list/hub-list.component';
-import { DailyRecord } from '../../feature/chess/chess.interface';
-import { DailyService, todayString } from '../../feature/chess/daily.service';
-import { PRACTICE_GROUPS } from '../../feature/hub/hub.const';
+import { RouterLink } from '@angular/router';
 import { I18nService } from '../../feature/i18n/i18n.service';
 import { TPipe } from '../../feature/i18n/t.pipe';
-import { ReviewService } from '../../feature/practice/review.service';
+import { BANK } from '../../feature/practice/practice.bank';
+import { PracticeService } from '../../feature/practice/practice.service';
+import { groupLabel, THEORY_GROUPS } from '../../feature/theory/theory.catalog';
+import { langOf } from '../../feature/theory/theory.util';
 
-/** The Practice hub: pick a training mode, grouped, two related modes to a row. */
+/** The practice hub: every topic, mixed practice and the missed problems that are due. */
 @Component({
-	imports: [HubListComponent, TPipe],
+	imports: [RouterLink, TPipe],
 	templateUrl: './practice.component.html',
 })
 export class PracticeComponent {
-	private readonly _daily = inject(DailyService);
 	private readonly _i18n = inject(I18nService);
-	private readonly _review = inject(ReviewService);
+	protected readonly practice = inject(PracticeService);
+	protected readonly lang = computed(() => langOf(this._i18n.language()));
+	/** Personal numbers are read in the browser only, so the prerendered page is the same for everyone. */
+	protected readonly ready = signal(false);
 
-	protected readonly groups = PRACTICE_GROUPS;
-	/** Today's daily result: undefined until read in the browser, where the daily results live. */
-	private readonly _record = signal<DailyRecord | null | undefined>(undefined);
-	protected readonly status = computed<Record<string, string | null>>(() => {
-		const record = this._record();
-		let daily: string | null = null;
-		if (record === null) daily = this._i18n.t('Not played today');
-		else if (record?.won) daily = this._i18n.t('Solved');
-		else if (record) daily = this._i18n.t('{hits} of {target} found', { hits: record.hits, target: record.target });
-		// the queue lives in this browser too: read once rendered there
-		const due = this._record() === undefined ? 0 : this._review.due().length;
-		const review = due ? this._i18n.t('{count} due today|{count} due today', { count: due }) : null;
-		return { '/practice/daily': daily, '/practice/review': review };
-	});
+	protected readonly topics = computed(() =>
+		THEORY_GROUPS.map((group) => ({
+			id: group.id,
+			label: groupLabel(group, this.lang()),
+			problems: BANK.count(group.id),
+		})).filter((topic) => topic.problems),
+	);
 
 	constructor() {
-		afterNextRender(() => this._record.set(this._daily.get(todayString())));
+		afterNextRender(() => this.ready.set(true));
+	}
+
+	protected accuracy(id: string): number | null {
+		const stat = this.practice.topics()[id];
+		return stat?.answered ? Math.round((stat.correct / stat.answered) * 100) : null;
 	}
 }

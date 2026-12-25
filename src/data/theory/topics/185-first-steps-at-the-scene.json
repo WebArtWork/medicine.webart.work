@@ -1,0 +1,52 @@
+{
+	"n": 185,
+	"slug": "185-first-steps-at-the-scene",
+	"title": {
+		"en": "First steps at the scene",
+		"ua": "Перші дії на місці події"
+	},
+	"short": {
+		"en": "First aid at the scene begins with safety, not with touching the casualty. Then you check whether the person responds, and if not, whether they are breathing normally, taking no more than 10 seconds. Call emergency help at 103 or 112. For example, a person who does not respond but breathes normally and has no suspected injury is put in the recovery position and watched until the ambulance arrives.",
+		"ua": "Домедична допомога на місці події починається з безпеки, а не з дотику до постраждалого. Потім перевіряють, чи людина реагує, а якщо ні, чи дихає вона нормально, витрачаючи на це не більше 10 секунд. Екстрену допомогу викликають за номером 103 або 112. Наприклад, людину, яка не реагує, але нормально дихає й не має підозри на травму, переводять у стабільне бокове положення та наглядають за нею до приїзду бригади."
+	},
+	"labels": {
+		"en": [
+			"Why it matters",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Навіщо це знати",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "In the first minutes there is usually no medical worker nearby, and the casualty’s life may depend on the people around. A clear order of actions helps to avoid panic, not to become a second casualty and not to miss a stop of breathing. In Ukraine the steps are described in Order No. 441 of the Ministry of Health (2022) on pre-medical aid. The steps below follow its procedure for an adult. The order is written for people without medical education whose duties include giving such aid, but it is useful for everyone to know it.",
+			"rules": "First make sure there is no danger. Then check consciousness: gently shake the person by the shoulder and ask loudly, “Are you all right? Do you need help?”. If the person responds, leave them in the position found if nothing threatens them, find out what happened, call emergency help, make them comfortable if needed and watch them. If there is no response, ask people nearby for help, addressing a particular person. A person lying face down is turned onto the back, the airway is opened and breathing is checked by “listen, look, feel”.",
+			"method": "Breathing is checked for up to 10 seconds. If you doubt that there is breathing, or it is not normal, treat it as absent. Normal breathing without consciousness means: the stable side (recovery) position, a call for emergency help and a check of breathing every 3 to 5 minutes until the team arrives. No breathing means: call and start cardiopulmonary resuscitation. Emergency numbers are 103 and 112. Follow the dispatcher’s instructions. The order treats as an adult a person over 18 or one who looks like an adult.",
+			"example": "In a task, go through the chain: safety, consciousness, breathing, call, action. Check for a possible injury, such as a fall from a height. In that case assume an injury of the neck part of the spine and limit its movement as much as possible. If such a casualty breathes, do not turn them into the recovery position: keep the airway open by pushing the lower jaw forward until the team comes. If there are witnesses, one of them can make the call while you continue to help.",
+			"mistakes": "In a school corridor an adult is lying on their back. Nobody saw a fall or another injury, and the place is safe. They do not respond, but their breathing is normal. What should be done? Step 1: safety has been checked. Step 2: there is no response, so call for help from a particular person. Step 3: open the airway and check breathing for up to 10 seconds: it is normal. Step 4: since no injury is suspected, put the person in the recovery position. Step 5: call 103 or 112 and check breathing every 3 to 5 minutes. Try it: what changes if the breathing becomes abnormal? (Answer: treat it as absent, tell the dispatcher and start resuscitation.)",
+			"practice": "Reading does not replace a practical course: opening the airway, the recovery position and the jaw thrust must be trained with an instructor. Common mistakes are to run to the casualty without looking for danger, to shout “someone call” without choosing a person, to check breathing for too long, to take rare noisy gasps for normal breathing, and to turn an injured person on the side without need. Children have a separate procedure in the same order.",
+			"related": "CPR and the defibrillator (#187); Severe bleeding: pressure, packing, tourniquet (#190); Burns, heat stroke and hypothermia (#196)"
+		},
+		"ua": {
+			"idea": "У перші хвилини медика поруч зазвичай немає, і життя постраждалого може залежати від людей навколо. Чіткий порядок дій допомагає не панікувати, не стати другим постраждалим і не пропустити зупинку дихання. В Україні ці кроки описано в наказі МОЗ № 441 (2022) про домедичну допомогу. Нижче викладено порядок дій для дорослого за цим наказом. Порядок написано для людей без медичної освіти, які за службовими обов’язками мають надавати таку допомогу, але знати його корисно кожному.",
+			"rules": "Спершу переконайтеся, що небезпеки немає. Далі перевірте свідомість: обережно потрясіть людину за плече та голосно запитайте: «З Вами все гаразд? Вам потрібна допомога?». Якщо людина реагує, залиште її в тому самому положенні, коли їй нічого не загрожує, з’ясуйте, що сталося, викличте екстрену допомогу, за потреби допоможіть зручно влаштуватися та наглядайте. Якщо реакції немає, покличте на допомогу людей поряд, звертаючись до конкретної особи. Того, хто лежить на животі, повертають на спину, відновлюють прохідність дихальних шляхів і перевіряють дихання прийомом «чути, бачити, відчувати».",
+			"method": "Дихання визначають до 10 секунд. Якщо є сумнів, чи людина дихає, або дихання ненормальне, вважають, що його немає. Нормальне дихання без свідомості означає: стабільне бокове положення, виклик екстреної допомоги та перевірку дихання кожні 3–5 хвилин до приїзду бригади. Відсутність дихання означає: виклик і серцево-легеневу реанімацію. Номери екстреної допомоги: 103 та 112. Виконуйте вказівки диспетчера. Дорослим за порядком вважають людину, якій понад 18 років або яка виглядає дорослою.",
+			"example": "У задачі йдіть ланцюжком: безпека, свідомість, дихання, виклик, дія. Перевірте, чи могла бути травма, наприклад падіння з висоти. Тоді вважають, що є травма шийного відділу хребта, і якнайбільше обмежують рухи в ньому. Якщо такий постраждалий дихає, його не повертають у стабільне бокове положення, а забезпечують прохідність дихальних шляхів висуванням нижньої щелепи до приїзду бригади. Якщо є свідки, один із них може телефонувати, поки ви далі допомагаєте. Виклик не відкладайте, а на запитання диспетчера відповідайте чітко й спокійно.",
+			"mistakes": "У шкільному коридорі на спині лежить доросла людина. Падіння чи іншої травми ніхто не бачив, місце безпечне. Вона не реагує, але дихає нормально. Що робити? Крок 1: безпеку перевірено. Крок 2: реакції немає, тому покличте на допомогу конкретну особу. Крок 3: відновіть прохідність дихальних шляхів і до 10 секунд перевіряйте дихання: воно нормальне. Крок 4: підозри на травму немає, тож переведіть людину в стабільне бокове положення. Крок 5: викличте 103 або 112 і перевіряйте дихання кожні 3–5 хвилин. Спробуйте самі: що зміниться, якщо дихання стане ненормальним? (Відповідь: вважати його відсутнім, повідомити диспетчера та почати реанімацію.)",
+			"practice": "Читання не замінює практичного курсу: відновлення прохідності дихальних шляхів, стабільне бокове положення та висування щелепи треба відпрацювати з інструктором. Типові помилки: підбігти, не оцінивши небезпеку, гукнути «хтось, подзвоніть», не обравши людину, надто довго перевіряти дихання, вважати рідкі шумні схлипування нормальним диханням і без потреби повертати травмовану людину на бік. Для дітей у тому самому наказі є окремий порядок.",
+			"related": "Серцево-легенева реанімація та дефібрилятор (#187); Масивна кровотеча: тиск, тампонування, джгут (#190); Опіки, тепловий удар і переохолодження (#196)"
+		}
+	}
+}

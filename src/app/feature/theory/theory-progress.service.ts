@@ -1,39 +1,40 @@
 import { isPlatformBrowser } from '@angular/common';
-import { inject, PLATFORM_ID, Service, signal } from '@angular/core';
+import { afterNextRender, inject, PLATFORM_ID, Service, signal } from '@angular/core';
 
-const STORAGE_KEY = 'wawchess_theory';
+const STORAGE_KEY = 'medicine_theory';
 
-export interface LessonProgress {
-	/** Last self-check answer: true when the reader got it right. */
-	checked?: boolean;
-}
-
-/** Theory self-check results, per lesson slug, kept in the browser like the daily results. */
+/** Which theories the reader marked as studied, by slug, kept in the browser. */
 @Service()
 export class TheoryProgressService {
 	private readonly _isBrowser = isPlatformBrowser(inject(PLATFORM_ID));
-	readonly lessons = signal<Record<string, LessonProgress>>(this._load());
+	/** Empty until the first render, like on the prerendered page: otherwise hydration would not match. */
+	readonly studied = signal<Record<string, boolean>>({});
 
-	get(slug: string): LessonProgress {
-		return this.lessons()[slug] ?? {};
+	constructor() {
+		afterNextRender(() => this.studied.set(this._load()));
 	}
 
-	answer(slug: string, correct: boolean) {
-		const next = { ...this.lessons(), [slug]: { ...this.get(slug), checked: correct } };
-		this.lessons.set(next);
+	isStudied(slug: string): boolean {
+		return !!this.studied()[slug];
+	}
+
+	toggle(slug: string) {
+		const next = { ...this.studied() };
+		if (next[slug]) delete next[slug];
+		else next[slug] = true;
+		this.studied.set(next);
 		if (!this._isBrowser) return;
 		try {
 			localStorage.setItem(STORAGE_KEY, JSON.stringify(next));
 		} catch {
-			// storage full or blocked: the result lasts for this visit only
+			// storage full or blocked: the mark lasts for this visit only
 		}
 	}
 
-	private _load(): Record<string, LessonProgress> {
-		if (!this._isBrowser) return {};
+	private _load(): Record<string, boolean> {
 		try {
 			const raw = localStorage.getItem(STORAGE_KEY);
-			return raw ? (JSON.parse(raw) as Record<string, LessonProgress>) : {};
+			return raw ? (JSON.parse(raw) as Record<string, boolean>) : {};
 		} catch {
 			return {};
 		}

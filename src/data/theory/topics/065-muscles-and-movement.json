@@ -1,0 +1,52 @@
+{
+	"n": 65,
+	"slug": "065-muscles-and-movement",
+	"title": {
+		"en": "Muscles and movement",
+		"ua": "М’язи та рух"
+	},
+	"short": {
+		"en": "Muscles are organs and tissues that can contract, that is, develop a pull. There are three types of muscle tissue: skeletal, smooth and cardiac. Skeletal muscles move the bones and obey our will, while the other two work without conscious control. A muscle can only pull, never push, so movement at a joint needs antagonists. To bend the arm at the elbow the biceps contracts, and to straighten it the triceps does.",
+		"ua": "М’язи складаються з тканини, здатної скорочуватися, тобто створювати тягу. Є три типи м’язової тканини: скелетна, гладка та серцева. Скелетні м’язи рухають кістки й підкоряються нашій волі, а два інші типи працюють без свідомого керування. М’яз уміє лише тягнути, але не штовхати, тому для рухів у суглобі потрібні м’язи-антагоністи. Щоб зігнути руку в лікті, скорочується двоголовий м’яз плеча, а щоб розігнути, триголовий."
+	},
+	"labels": {
+		"en": [
+			"Why it matters",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Навіщо це знати",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "Walking, breathing, the heartbeat, moving food along the gut and keeping posture all depend on muscles. Knowing how they work explains why we get tired, why training makes us stronger and why long sitting is harmful. In medicine this knowledge is needed for examining movement, for first aid and for recovery after injuries.",
+			"rules": "Muscle tissue responds to a signal by contracting. A skeletal muscle consists of long fibers with many nuclei, gathered into bundles and wrapped in connective tissue. Inside the fibers are protein filaments, actin and myosin. They slide past one another, and the muscle shortens or becomes tense. This needs energy in the form of ATP, which cells obtain by breaking down nutrients. The command comes as a nerve impulse along a motor neuron. Tendons attach the muscle to bones, and the bones work as levers. While working, muscles also release heat and help to keep body temperature; shivering in the cold is muscle contraction too.",
+			"method": "Skeletal muscle is striated and voluntary. Smooth muscle lies in the walls of blood vessels, the stomach, the intestine and the bladder; it is involuntary, contracts slowly and tires little. Cardiac muscle (myocardium) is striated but involuntary; its cells are joined to each other, and the heart can generate impulses itself. Antagonists act in opposite directions, synergists act together. A flexor bends a joint, an extensor straightens it. Muscle tone is a slight constant tension. In dynamic work a muscle alternately contracts and relaxes; in static work it holds tension for a long time. Fatigue is a temporary fall in the ability to work that passes after rest. Regular exercise makes muscle fibers thicker and the muscle stronger, while long immobility makes muscles weaker and smaller.",
+			"example": "To name the muscle type, ask two questions: does it have striations, and can it be controlled at will. For a movement, find the joint, then decide which muscle shortens: it pulls the bone, while its antagonist relaxes. For fatigue, look at the pace, the load and whether the work is static or dynamic. Fatigue comes sooner with a heavy load and a fast pace. Rest can be passive or active: during active rest other muscle groups work.",
+			"mistakes": "A student slowly raises a dumbbell by bending the arm at the elbow, then holds it still. What happens to the muscles? Step 1: the movement is flexion at the elbow joint. Step 2: the flexor, the biceps of the arm, shortens and pulls the forearm. Step 3: the antagonist, the triceps, mostly relaxes. Step 4: while the dumbbell is held still, the muscles stay tense without movement, which is static work, so fatigue comes quickly. Try it: which muscle on the back of the upper arm straightens the arm at the elbow? (Answer: the triceps.)",
+			"practice": "A muscle does not push a bone: it only pulls. The heart muscle is not smooth, although it does not obey our will. Antagonists do not always take turns completely: to hold a joint firm, both can be tense at once. Fatigue has several causes, including changes in the nervous system and in the muscle itself, so it cannot be explained by lactic acid alone. The diaphragm is a skeletal muscle, although we usually breathe without thinking about it.",
+			"related": "The skeleton and joints (#61); The neuron and the reflex arc (#75); How the body is organized (#1)"
+		},
+		"ua": {
+			"idea": "Ходьба, дихання, серцебиття, просування їжі кишечником і підтримання постави залежать від м’язів. Знання про їхню роботу пояснює, чому ми втомлюємося, чому тренування роблять нас сильнішими й чому шкідливо довго сидіти. У медицині це потрібно для оцінювання рухів, домедичної допомоги та відновлення після травм.",
+			"rules": "М’язова тканина відповідає на сигнал скороченням. Скелетний м’яз складається з довгих волокон із багатьма ядрами, зібраних у пучки й оточених сполучною тканиною. Усередині волокон є білкові нитки актину та міозину. Вони ковзають одна вздовж одної, і м’яз коротшає або напружується. Для цього потрібна енергія у вигляді АТФ, яку клітини отримують, розщеплюючи поживні речовини. Команда надходить нервовим імпульсом по руховому нейрону. Сухожилки кріплять м’яз до кісток, а кістки працюють як важелі. Під час роботи м’язи також виділяють тепло й допомагають підтримувати температуру тіла; тремтіння на холоді теж є скороченням м’язів.",
+			"method": "Скелетна м’язова тканина посмугована й довільна. Гладка міститься в стінках судин, шлунка, кишечнику та сечового міхура; вона мимовільна, скорочується повільно й мало втомлюється. Серцевий м’яз (міокард) посмугований, але мимовільний; його клітини з’єднані між собою, а серце здатне саме створювати імпульси. Антагоністи діють у протилежних напрямках, синергісти разом. Згинач згинає суглоб, розгинач розгинає. М’язовий тонус: легке постійне напруження. Під час динамічної роботи м’яз по черзі скорочується й розслабляється, під час статичної довго утримує напруження. Втома: тимчасове зниження працездатності, яке минає після відпочинку. Регулярні навантаження потовщують м’язові волокна, і м’яз стає сильнішим, а за тривалої нерухомості м’язи слабшають і зменшуються.",
+			"example": "Щоб визначити тип тканини, поставте два запитання: чи є в неї посмугованість і чи можна керувати нею за бажанням. Аналізуючи рух, знайдіть суглоб, а потім визначте, який м’яз коротшає: він тягне кістку, а його антагоніст розслабляється. Оцінюючи втому, зверніть увагу на темп, навантаження та на те, статична це робота чи динамічна. Втома настає швидше за великого навантаження та швидкого темпу. Відпочинок буває пасивним і активним: під час активного працюють інші групи м’язів.",
+			"mistakes": "Учень повільно піднімає гантель, згинаючи руку в лікті, а потім тримає її нерухомо. Що відбувається з м’язами? Крок 1: рух є згинанням у ліктьовому суглобі. Крок 2: згинач, двоголовий м’яз плеча, коротшає й тягне передпліччя. Крок 3: антагоніст, триголовий м’яз, переважно розслаблений. Крок 4: коли гантель утримують, м’язи напружені без руху, це статична робота, тому втома настає швидко. Спробуйте самі: який м’яз на задній поверхні плеча розгинає руку в лікті? (Відповідь: триголовий м’яз плеча.)",
+			"practice": "М’яз не штовхає кістку, а тільки тягне. Серцевий м’яз не є гладким, хоча й не підкоряється нашій волі. Антагоністи не завжди працюють суворо по черзі: щоб закріпити суглоб, обидва можуть бути напружені одночасно. Втома має кілька причин, зокрема зміни в нервовій системі та в самому м’язі, тому її не можна пояснити лише молочною кислотою. Діафрагма є скелетним м’язом, хоча зазвичай ми дихаємо, не думаючи про це.",
+			"related": "Скелет і суглоби (#61); Нейрон і рефлекторна дуга (#75); Будова організму: клітини, тканини, органи, системи (#1)"
+		}
+	}
+}

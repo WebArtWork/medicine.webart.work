@@ -1,0 +1,52 @@
+{
+	"n": 178,
+	"slug": "178-clinical-thinking-from-symptom-to-diagnosis",
+	"title": {
+		"en": "Clinical thinking: from symptom to diagnosis",
+		"ua": "Клінічне мислення: від симптому до діагнозу"
+	},
+	"short": {
+		"en": "Clinical thinking is the path from a patient’s complaint to a well founded conclusion about its cause. A doctor listens, asks about the history, examines, lists the possible causes and then checks them one by one. For example, weakness and dizziness in a schoolgirl may come from a missed breakfast, lack of water, low hemoglobin or an infection. One symptom is rarely enough, and alarm signs are looked for first.",
+		"ua": "Клінічне мислення веде від скарги пацієнта до обґрунтованого висновку про її причину. Лікар вислуховує, розпитує про історію хвороби, оглядає, складає перелік можливих причин і перевіряє їх одну за одною. Наприклад, слабкість і запаморочення в учениці можуть бути через пропущений сніданок, нестачу води, низький гемоглобін чи інфекцію. Одного симптому зазвичай замало, а тривожні ознаки шукають насамперед."
+	},
+	"labels": {
+		"en": [
+			"Why it matters",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Навіщо це знати",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "The same symptom can have many causes, from harmless to dangerous. If a person jumps to the first idea, an important cause is easily missed. Clinical thinking gives an order of work: what to find out, what to suspect and how to check it. A future nurse, paramedic or doctor uses it every day, and a patient who understands it can describe complaints more clearly. It also shows why a diagnosis is not made from one line found on the Internet.",
+			"rules": "The work goes in steps. First come the complaints, what the person feels. Then the history (anamnesis): when and how it began, how it changes, what came before, which illnesses and allergies the person has had. The examination follows: looking, feeling with the hands (palpation), tapping (percussion), listening (auscultation) and measuring vital signs. From these facts the doctor makes a list of possible causes (the differential diagnosis). Questions and tests are then chosen to support or reject each of them. A new fact can change the list, so the conclusion is revised when needed.",
+			"method": "A symptom in the narrow sense is what the patient reports, such as pain or nausea. An objective sign is what another person can see or measure, such as fever or a rash. Textbooks often call both of them symptoms: subjective and objective. A syndrome is a group of signs linked by a common mechanism. Vital signs are pulse, breathing rate, blood pressure, temperature and oxygen saturation. Alarm signs (red flags) point to possible danger: sudden chest pain, shortness of breath, weakness on one side of the body, disturbed speech or consciousness, a sudden very severe headache, heavy bleeding.",
+			"example": "In a task, first write out the facts and separate complaints from objective signs. Look for alarm signs: if there are any, the right step is to call emergency help, not to keep guessing. Then name at least two or three possible causes. For each one ask: which facts support it, which speak against it, and which question or test would tell it apart from the others? Choose the answer that explains all the facts, not just one of them.",
+			"mistakes": "A 15-year-old girl has felt tired and dizzy for several weeks. She has no chest pain and has not fainted. She is pale, her temperature is 36.6 °C, and a blood test shows hemoglobin below the reference range. Which assumption is best supported? Step 1: there are no urgent alarm signs. Step 2: the possible causes are lack of sleep, irregular meals, an infection and anemia. Step 3: paleness and low hemoglobin point to anemia, while a normal temperature makes an infection less likely but does not exclude it. Step 4: anemia is not the final answer, because it has different causes, which a doctor looks for with more questions and tests. Try it: a person suddenly cannot lift one arm and speaks unclearly; what comes first, a list of causes or a call to 103 or 112? (Answer: the call to 103 or 112.)",
+			"practice": "This lesson is for learning: symptoms and test results are judged by a doctor, and in an emergency one calls 103 or 112. It does not teach how to diagnose oneself or others. Common mistakes are to stop at the first fitting idea, to notice only the facts that confirm it, to treat one abnormal number as a disease, and to think that a normal test excludes every illness. Another mistake is to forget that two illnesses can be present at once.",
+			"related": "Vital signs (#171); Reading blood and urine tests (#175); Inflammation and fever (#141)"
+		},
+		"ua": {
+			"idea": "Той самий симптом може мати багато причин, від безпечних до загрозливих. Якщо вхопитися за першу думку, важливу причину легко пропустити. Клінічне мислення задає порядок роботи: що з’ясувати, що припустити та як це перевірити. Майбутні медсестра, фельдшер чи лікар користуються ним щодня, а пацієнт, який його розуміє, чіткіше описує скарги. Воно також пояснює, чому діагноз не ставлять за одним рядком з інтернету.",
+			"rules": "Робота йде кроками. Спершу збирають скарги, тобто те, що людина відчуває. Далі історію (анамнез): коли й як усе почалося, як змінюється, що цьому передувало, які хвороби та алергії людина мала. Потім огляд: роздивляються, обмацують (пальпація), простукують (перкусія), вислуховують (аускультація) та вимірюють життєві показники. За цими фактами лікар складає перелік можливих причин (диференційний діагноз). Далі добирає запитання й обстеження, які підтверджують або відкидають кожну з них. Новий факт може змінити перелік, тому висновок за потреби переглядають.",
+			"method": "Симптом у вузькому значенні це те, про що повідомляє пацієнт, наприклад біль чи нудота. Об’єктивна ознака це те, що може побачити або виміряти інша людина, наприклад гарячка чи висип. У підручниках те й інше часто називають симптомами: суб’єктивними та об’єктивними. Синдром є групою ознак, пов’язаних спільним механізмом. Життєві показники: пульс, частота дихання, артеріальний тиск, температура та сатурація. Тривожні ознаки (червоні прапорці) вказують на можливу небезпеку: раптовий біль у грудях, задишка, слабкість з одного боку тіла, порушення мовлення чи свідомості, раптовий дуже сильний головний біль, сильна кровотеча.",
+			"example": "У задачі спершу випишіть факти та відокремте скарги від об’єктивних ознак. Пошукайте тривожні ознаки: якщо вони є, правильний крок полягає у виклику екстреної допомоги, а не в подальших здогадах. Потім назвіть щонайменше дві чи три можливі причини. Щодо кожної запитайте: які факти її підтримують, які заперечують і яке запитання чи обстеження відрізнить її від інших? Обирайте відповідь, що пояснює всі факти, а не лише один.",
+			"mistakes": "Дівчина 15 років кілька тижнів почувається втомленою, паморочиться голова. Болю в грудях немає, свідомості вона не втрачала. Шкіра бліда, температура 36,6 °C, в аналізі крові гемоглобін нижчий за референтні межі. Яке припущення найбільш обґрунтоване? Крок 1: невідкладних тривожних ознак немає. Крок 2: можливі причини це недосипання, нерегулярне харчування, інфекція та анемія. Крок 3: блідість і низький гемоглобін вказують на анемію, а нормальна температура робить інфекцію менш імовірною, хоч і не виключає її. Крок 4: анемія ще не є остаточною відповіддю, бо має різні причини, які лікар з’ясовує додатковими запитаннями й аналізами. Спробуйте самі: людина раптом не може підняти одну руку й нерозбірливо говорить; що спершу, перелік причин чи виклик 103 або 112? (Відповідь: виклик 103 або 112.)",
+			"practice": "Цей урок призначений для навчання: симптоми та результати аналізів оцінює лікар, а в невідкладному стані телефонують 103 або 112. Він не вчить ставити діагноз собі чи іншим. Типові помилки: зупинитися на першій придатній думці, помічати лише факти, що її підтверджують, вважати одне відхилене число хворобою та думати, що нормальний аналіз виключає будь-яку недугу. Ще одна помилка: забути, що дві хвороби можуть бути одночасно.",
+			"related": "Життєві показники (#171); Аналізи крові та сечі: як читати результат (#175); Запалення та гарячка (#141)"
+		}
+	}
+}
