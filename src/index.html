@@ -2,72 +2,39 @@
 <html lang="en">
 	<head>
 		<meta charset="utf-8" />
-		<title>Medicine | Learn the science of healthcare</title>
+		<title>Medicine | Learn it, practise it, prove it</title>
 		<base href="/" />
 		<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 		<script>
 			try {
-				const storedMode = localStorage.getItem('theme.mode');
-				const preferredMode =
-					storedMode === 'dark' || storedMode === 'light'
-						? storedMode
-						: window.matchMedia('(prefers-color-scheme: dark)').matches
-							? 'dark'
-							: 'light';
-				document.documentElement.setAttribute('data-mode', preferredMode);
+				const mode = localStorage.getItem('theme.mode');
+				document.documentElement.dataset.mode = mode === 'dark' ? 'dark' : 'light';
 			} catch {}
 		</script>
-
 		<meta
 			name="description"
-			content="Study anatomy, physiology, disease and medical reasoning through structured lessons and fictional clinical cases."
+			content="Medicine lessons in English and Ukrainian: short explanations, detailed theories, worked examples and practice."
 		/>
-
-		<meta name="theme-color" content="#F5FAF9" media="(prefers-color-scheme: light)" />
-		<meta name="theme-color" content="#102322" media="(prefers-color-scheme: dark)" />
 		<meta name="author" content="Medicine" />
 		<meta name="robots" content="index, follow" />
-
-		<meta itemprop="name" content="Medicine | Learn the science of healthcare" />
-		<meta
-			itemprop="description"
-			content="Study anatomy, physiology, disease and medical reasoning through structured lessons and fictional clinical cases."
-		/>
-		<meta itemprop="image" content="https://medicine.webart.work/seo/dashboard.jpg" />
-
+		<meta name="theme-color" content="#EFEEEA" media="(prefers-color-scheme: light)" />
+		<meta name="theme-color" content="#151311" media="(prefers-color-scheme: dark)" />
 		<meta property="og:type" content="website" />
 		<meta property="og:site_name" content="Medicine" />
-		<meta property="og:locale" content="en_US" />
-		<meta property="og:url" content="https://medicine.webart.work/" />
-		<meta property="og:title" content="Medicine | Learn the science of healthcare" />
+		<meta property="og:title" content="Medicine | Learn it, practise it, prove it" />
 		<meta
 			property="og:description"
-			content="Study anatomy, physiology, disease and medical reasoning through structured lessons and fictional clinical cases."
+			content="Medicine lessons in English and Ukrainian: short explanations, detailed theories, worked examples and practice."
 		/>
-		<meta property="og:image" content="https://medicine.webart.work/seo/dashboard.jpg" />
+		<meta property="og:url" content="https://medicine.webart.work/" />
+		<meta property="og:image" content="https://medicine.webart.work/seo/cover.jpg" />
 		<meta property="og:image:width" content="1200" />
 		<meta property="og:image:height" content="630" />
-		<meta property="og:image:type" content="image/jpeg" />
-
 		<meta name="twitter:card" content="summary_large_image" />
-		<meta name="twitter:title" content="Medicine | Learn the science of healthcare" />
-		<meta
-			name="twitter:description"
-			content="Study anatomy, physiology, disease and medical reasoning through structured lessons and fictional clinical cases."
-		/>
-		<meta name="twitter:image" content="https://medicine.webart.work/seo/dashboard.jpg" />
-		<meta name="twitter:image:src" content="https://medicine.webart.work/seo/dashboard.jpg" />
-
+		<meta name="twitter:image" content="https://medicine.webart.work/seo/cover.jpg" />
 		<link rel="canonical" href="https://medicine.webart.work/" />
-		<link rel="icon" type="image/x-icon" href="favicon.png" />
-		<!-- without scripts nothing would ever remove the splash screen -->
-		<noscript
-			><style>
-				.splash {
-					display: none !important;
-				}
-			</style></noscript
-		>
+		<link rel="icon" type="image/svg+xml" href="favicon.svg" />
+		<link rel="manifest" href="/manifest.webmanifest" />
 	</head>
 	<body>
 		<app-root></app-root>

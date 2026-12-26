@@ -6,14 +6,14 @@ import { CONTACT_EMAIL } from '../../feature/legal/legal.const';
 
 /**
  * The privacy policy. Keep it in step with what the app stores: AccountService, firestore.rules
- * and the wawchess_* keys in localStorage. Its translations live in /i18n/pages/privacy/.
+ * and the medicine_* keys in localStorage. Its translations live in /i18n/pages/privacy/.
  */
 @Component({
 	imports: [RouterLink, TPipe],
 	templateUrl: './privacy.component.html',
 })
 export class PrivacyComponent {
-	protected readonly updated = '18 October 2026';
+	protected readonly updated = '7 November 2026';
 	protected readonly email = CONTACT_EMAIL;
 
 	constructor() {

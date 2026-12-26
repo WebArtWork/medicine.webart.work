@@ -8,10 +8,9 @@ export interface NavLink {
 	matches?: string[];
 }
 
-/** Each link opens a hub; every mode page sits under its hub's path, so the prefix match marks it. */
 export const NAV_LINKS: NavLink[] = [
 	{ label: 'Theory', path: '/theory', icon: 'study' },
-	{ label: 'Library', path: '/library', icon: 'library' },
-	{ label: 'Practice', path: '/practice', icon: 'play' },
-	{ label: 'Class', path: '/classes', icon: 'users', matches: ['/classes', '/class', '/lesson'] },
+	{ label: 'Practice', path: '/practice', icon: 'check' },
+	{ label: 'Climb', path: '/climb', icon: 'library' },
+	{ label: 'World', path: '/world', icon: 'globe' },
 ];

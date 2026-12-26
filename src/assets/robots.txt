@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://chess.webart.work/sitemap.xml
+Sitemap: https://medicine.webart.work/sitemap.xml

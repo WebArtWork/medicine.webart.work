@@ -20,6 +20,8 @@ export class NavStateService {
 
 	isActive(link: NavLink): boolean {
 		const url = this._url();
-		return (link.matches ?? [link.path]).some((prefix) => url === prefix || url.startsWith(prefix + '/'));
+		return (link.matches ?? [link.path]).some(
+			(prefix) => url === prefix || (prefix !== '/' && url.startsWith(prefix + '/')),
+		);
 	}
 }

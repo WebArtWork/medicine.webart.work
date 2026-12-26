@@ -4,8 +4,7 @@ import { Router } from '@angular/router';
 import { companyProfile } from '../company/company.data';
 
 /**
- * Shares the current page by its public website URL, also from inside the native app (whose own origin is local).
- * With App Links / Universal Links set up, that URL opens the app when it is installed, and the site otherwise.
+ * Shares the current page by its public website URL.
  */
 @Service()
 export class ShareService {
@@ -27,10 +26,7 @@ export class ShareService {
 		if (!this._isBrowser) return;
 		const url = this.url();
 		const title = this._document.title;
-		if (_isNative()) {
-			// the native sheet needs no tap; loaded on use, to keep the plugin out of the first download
-			void import('@capacitor/share').then(({ Share }) => Share.share({ title, url, dialogTitle: title })).catch(() => {});
-		} else if (navigator.share) {
+		if (navigator.share) {
 			// closing the sheet is a choice, not a failure; anything else falls back to copying
 			navigator.share({ title, url }).catch((error) => !_isCancel(error) && this._copy(url));
 		} else {
@@ -44,29 +40,11 @@ export class ShareService {
 			clearTimeout(this._copiedTimer);
 			this._copiedTimer = setTimeout(() => this.copied.set(false), 2000);
 		};
-		navigator.clipboard.writeText(url).then(done, () => _legacyCopy(this._document, url) && done());
+		const legacy = () => _legacyCopy(this._document, url) && done();
+		// an address without https has no Clipboard API at all
+		if (navigator.clipboard) navigator.clipboard.writeText(url).then(done, legacy);
+		else legacy();
 	}
-
-	/** In the native app, opens shared website links (App Links / Universal Links) on the matching page. */
-	async listenForLinks() {
-		if (!this._isBrowser || !_isNative()) return;
-		const { App } = await import('@capacitor/app');
-		void App.addListener('appUrlOpen', ({ url }) => this._open(url));
-		// a link that launched a closed app
-		void App.getLaunchUrl().then((launch) => launch?.url && this._open(launch.url));
-	}
-
-	private _open(url: string) {
-		const link = new URL(url);
-		if (link.host === new URL(companyProfile.siteUrl).host) {
-			void this._router.navigateByUrl(link.pathname + link.search + link.hash);
-		}
-	}
-}
-
-/** The Capacitor bridge sets window.Capacitor inside the app; checked without loading @capacitor/core. */
-function _isNative(): boolean {
-	return !!(globalThis as { Capacitor?: { isNativePlatform?: () => boolean } }).Capacitor?.isNativePlatform?.();
 }
 
 function _isCancel(error: unknown): boolean {

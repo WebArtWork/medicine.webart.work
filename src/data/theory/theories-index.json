@@ -1,0 +1,242 @@
+[
+	{
+		"n": 1,
+		"slug": "001-how-the-body-is-organized",
+		"title": {
+			"en": "How the body is organized",
+			"ua": "Будова організму: клітини, тканини, органи, системи"
+		}
+	},
+	{
+		"n": 4,
+		"slug": "004-homeostasis-and-feedback",
+		"title": {
+			"en": "Homeostasis and feedback",
+			"ua": "Гомеостаз і зворотний зв’язок"
+		}
+	},
+	{
+		"n": 6,
+		"slug": "006-medical-terms-and-their-parts",
+		"title": {
+			"en": "Medical terms and their parts",
+			"ua": "Медичні терміни: корені, префікси, суфікси"
+		}
+	},
+	{
+		"n": 11,
+		"slug": "011-blood-and-what-it-does",
+		"title": {
+			"en": "Blood and what it does",
+			"ua": "Кров: склад і функції"
+		}
+	},
+	{
+		"n": 14,
+		"slug": "014-the-heart-and-the-cardiac-cycle",
+		"title": {
+			"en": "The heart and the cardiac cycle",
+			"ua": "Серце: будова та серцевий цикл"
+		}
+	},
+	{
+		"n": 17,
+		"slug": "017-blood-vessels-and-blood-pressure",
+		"title": {
+			"en": "Blood vessels and blood pressure",
+			"ua": "Судини й артеріальний тиск"
+		}
+	},
+	{
+		"n": 27,
+		"slug": "027-breathing-and-gas-exchange",
+		"title": {
+			"en": "Breathing and gas exchange",
+			"ua": "Дихання та газообмін"
+		}
+	},
+	{
+		"n": 37,
+		"slug": "037-digestion-the-path-of-food",
+		"title": {
+			"en": "Digestion: the path of food",
+			"ua": "Травлення: шлях їжі"
+		}
+	},
+	{
+		"n": 51,
+		"slug": "051-kidneys-and-urine",
+		"title": {
+			"en": "Kidneys and urine",
+			"ua": "Нирки та утворення сечі"
+		}
+	},
+	{
+		"n": 61,
+		"slug": "061-the-skeleton-and-joints",
+		"title": {
+			"en": "The skeleton and joints",
+			"ua": "Скелет і суглоби"
+		}
+	},
+	{
+		"n": 65,
+		"slug": "065-muscles-and-movement",
+		"title": {
+			"en": "Muscles and movement",
+			"ua": "М’язи та рух"
+		}
+	},
+	{
+		"n": 75,
+		"slug": "075-the-neuron-and-the-reflex-arc",
+		"title": {
+			"en": "The neuron and the reflex arc",
+			"ua": "Нейрон і рефлекторна дуга"
+		}
+	},
+	{
+		"n": 79,
+		"slug": "079-the-brain-and-its-parts",
+		"title": {
+			"en": "The brain and its parts",
+			"ua": "Головний мозок: відділи та функції"
+		}
+	},
+	{
+		"n": 95,
+		"slug": "095-hormones-and-endocrine-glands",
+		"title": {
+			"en": "Hormones and endocrine glands",
+			"ua": "Гормони та ендокринні залози"
+		}
+	},
+	{
+		"n": 107,
+		"slug": "107-innate-and-adaptive-immunity",
+		"title": {
+			"en": "Innate and adaptive immunity",
+			"ua": "Імунітет: вроджений і набутий"
+		}
+	},
+	{
+		"n": 111,
+		"slug": "111-how-vaccines-work",
+		"title": {
+			"en": "How vaccines work",
+			"ua": "Вакцини: як вони працюють"
+		}
+	},
+	{
+		"n": 121,
+		"slug": "121-bacteria-viruses-fungi-and-parasites",
+		"title": {
+			"en": "Bacteria, viruses, fungi and parasites",
+			"ua": "Бактерії, віруси, гриби та паразити"
+		}
+	},
+	{
+		"n": 125,
+		"slug": "125-how-infections-spread",
+		"title": {
+			"en": "How infections spread",
+			"ua": "Як передаються інфекції"
+		}
+	},
+	{
+		"n": 129,
+		"slug": "129-antibiotics-and-resistance",
+		"title": {
+			"en": "Antibiotics and resistance",
+			"ua": "Антибіотики та стійкість до них"
+		}
+	},
+	{
+		"n": 141,
+		"slug": "141-inflammation-and-fever",
+		"title": {
+			"en": "Inflammation and fever",
+			"ua": "Запалення та гарячка"
+		}
+	},
+	{
+		"n": 145,
+		"slug": "145-atherosclerosis-heart-attack-and-stroke",
+		"title": {
+			"en": "Atherosclerosis, heart attack and stroke",
+			"ua": "Атеросклероз, інфаркт та інсульт"
+		}
+	},
+	{
+		"n": 149,
+		"slug": "149-diabetes",
+		"title": {
+			"en": "Diabetes",
+			"ua": "Цукровий діабет"
+		}
+	},
+	{
+		"n": 159,
+		"slug": "159-how-medicines-work",
+		"title": {
+			"en": "How medicines work",
+			"ua": "Як діють ліки: доза, шлях, побічна дія"
+		}
+	},
+	{
+		"n": 171,
+		"slug": "171-vital-signs",
+		"title": {
+			"en": "Vital signs",
+			"ua": "Життєві показники"
+		}
+	},
+	{
+		"n": 175,
+		"slug": "175-reading-blood-and-urine-tests",
+		"title": {
+			"en": "Reading blood and urine tests",
+			"ua": "Аналізи крові та сечі: як читати результат"
+		}
+	},
+	{
+		"n": 178,
+		"slug": "178-clinical-thinking-from-symptom-to-diagnosis",
+		"title": {
+			"en": "Clinical thinking: from symptom to diagnosis",
+			"ua": "Клінічне мислення: від симптому до діагнозу"
+		}
+	},
+	{
+		"n": 185,
+		"slug": "185-first-steps-at-the-scene",
+		"title": {
+			"en": "First steps at the scene",
+			"ua": "Перші дії на місці події"
+		}
+	},
+	{
+		"n": 187,
+		"slug": "187-cpr-and-the-defibrillator",
+		"title": {
+			"en": "CPR and the defibrillator",
+			"ua": "Серцево-легенева реанімація та дефібрилятор"
+		}
+	},
+	{
+		"n": 190,
+		"slug": "190-severe-bleeding-pressure-packing-tourniquet",
+		"title": {
+			"en": "Severe bleeding: pressure, packing, tourniquet",
+			"ua": "Масивна кровотеча: тиск, тампонування, джгут"
+		}
+	},
+	{
+		"n": 196,
+		"slug": "196-burns-heat-stroke-and-hypothermia",
+		"title": {
+			"en": "Burns, heat stroke and hypothermia",
+			"ua": "Опіки, тепловий удар і переохолодження"
+		}
+	}
+]

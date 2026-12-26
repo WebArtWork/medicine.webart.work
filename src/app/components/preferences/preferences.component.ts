@@ -10,13 +10,25 @@ import { IconComponent } from '../icon/icon.component';
 	imports: [IconComponent, TPipe],
 	template: `
 		<section class="flex flex-col gap-3" aria-labelledby="appearance-title">
-			<h2 id="appearance-title" class="text-sm font-medium text-mute">{{ 'Appearance' | t }}</h2>
+			<h2 id="appearance-title" class="text-sm font-medium text-mute">
+				{{ 'Appearance' | t }}
+			</h2>
 			<div class="flex gap-2" role="group" [attr.aria-label]="'Appearance' | t">
-				<button class="ds-chip h-11 px-4" type="button" [attr.aria-pressed]="!isDark()" (click)="set('light')">
+				<button
+					class="ds-chip h-11 px-4"
+					type="button"
+					[attr.aria-pressed]="!isDark()"
+					(click)="set('light')"
+				>
 					<app-icon name="sun" />
 					{{ 'Light' | t }}
 				</button>
-				<button class="ds-chip h-11 px-4" type="button" [attr.aria-pressed]="isDark()" (click)="set('dark')">
+				<button
+					class="ds-chip h-11 px-4"
+					type="button"
+					[attr.aria-pressed]="isDark()"
+					(click)="set('dark')"
+				>
 					<app-icon name="moon" />
 					{{ 'Dark' | t }}
 				</button>

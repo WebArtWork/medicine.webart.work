@@ -1,0 +1,107 @@
+[
+	{
+		"id": "basics",
+		"label": "The body and the language of medicine",
+		"labelUa": "Організм людини та мова медицини",
+		"from": 1,
+		"to": 10
+	},
+	{
+		"id": "circulation",
+		"label": "Blood, heart and vessels",
+		"labelUa": "Кров, серце та судини",
+		"from": 11,
+		"to": 26
+	},
+	{
+		"id": "breathing",
+		"label": "Breathing",
+		"labelUa": "Дихання",
+		"from": 27,
+		"to": 36
+	},
+	{
+		"id": "digestion",
+		"label": "Digestion and nutrition",
+		"labelUa": "Травлення та харчування",
+		"from": 37,
+		"to": 50
+	},
+	{
+		"id": "kidneys",
+		"label": "Kidneys and water balance",
+		"labelUa": "Нирки та водний баланс",
+		"from": 51,
+		"to": 60
+	},
+	{
+		"id": "movement",
+		"label": "Bones, muscles and skin",
+		"labelUa": "Кістки, м’язи та шкіра",
+		"from": 61,
+		"to": 74
+	},
+	{
+		"id": "nerves",
+		"label": "Nervous system and senses",
+		"labelUa": "Нервова система та органи чуття",
+		"from": 75,
+		"to": 94
+	},
+	{
+		"id": "hormones",
+		"label": "Hormones and reproduction",
+		"labelUa": "Гормони та розмноження",
+		"from": 95,
+		"to": 106
+	},
+	{
+		"id": "immunity",
+		"label": "Immunity",
+		"labelUa": "Імунітет",
+		"from": 107,
+		"to": 120
+	},
+	{
+		"id": "infections",
+		"label": "Microbes and infections",
+		"labelUa": "Мікроби та інфекції",
+		"from": 121,
+		"to": 140
+	},
+	{
+		"id": "disease",
+		"label": "How diseases develop",
+		"labelUa": "Як розвиваються хвороби",
+		"from": 141,
+		"to": 158
+	},
+	{
+		"id": "medicines",
+		"label": "Medicines",
+		"labelUa": "Лікарські засоби",
+		"from": 159,
+		"to": 170
+	},
+	{
+		"id": "examination",
+		"label": "Examination, tests and clinical thinking",
+		"labelUa": "Обстеження, аналізи та клінічне мислення",
+		"from": 171,
+		"to": 184
+	},
+	{
+		"id": "first-aid",
+		"label": "First aid",
+		"labelUa": "Домедична допомога",
+		"from": 185,
+		"to": 214
+	},
+	{
+		"id": "public-health",
+		"label": "Public health and ethics",
+		"labelUa": "Громадське здоров’я та етика",
+		"from": 215,
+		"to": 230
+	}
+]

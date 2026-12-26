@@ -1,405 +1,224 @@
 {
 	"_id": "",
+	"logo": "/logo.svg",
 	"name": "Medicine",
-	"title": "Medicine | Learn the science of healthcare",
-	"description": "Study anatomy, physiology, disease and medical reasoning through structured lessons and fictional clinical cases.",
-	"image": "https://medicine.webart.work/logo.png",
+	"title": "Medicine | Learn it, practise it, prove it",
+	"description": "An introduction to medicine in Ukrainian and English: 30 lessons on the human body, infections, tests, clinical thinking and first aid, with practice.",
 	"siteUrl": "https://medicine.webart.work",
+	"image": "https://medicine.webart.work/logo.svg",
 	"defaultSeo": {
-		"image": "/seo/dashboard.jpg"
+		"title": "Medicine | Learn it, practise it, prove it",
+		"description": "An introduction to medicine in Ukrainian and English: 30 lessons on the human body, infections, tests, clinical thinking and first aid, with practice.",
+		"image": "/seo/cover.jpg"
 	},
 	"pageSeo": {
 		"/": {
-			"title": "Medicine | Learn the science of healthcare",
-			"description": "Study anatomy, physiology, disease and medical reasoning through structured lessons and fictional clinical cases.",
-			"image": "/seo/dashboard.jpg"
-		},
-		"/practice": {
-			"title": "Chess practice modes",
-			"description": "Pick a chess training mode: daily puzzle and review, mates and tactics, calculation, threats and sacrifices, position judgment, openings and endgames. Every position comes from a real game.",
-			"image": "/seo/practice.jpg"
-		},
-		"/practice/daily": {
-			"title": "Daily chess puzzle",
-			"description": "Solve a new chess puzzle every day, the same for everyone. Each one comes from a real game and asks you to find every good move in the position.",
-			"image": "/seo/daily.jpg"
-		},
-		"/practice/good-moves": {
-			"title": "Good moves: chess candidate move puzzles",
-			"description": "Chess positions with several good moves: find them all before you commit. Puzzles from real games that train candidate move thinking.",
-			"image": "/seo/practice-good-moves.jpg"
-		},
-		"/practice/mate-in-one": {
-			"title": "Mate in 1 chess puzzles",
-			"description": "Find the mating move in positions from real games. One try per puzzle, with a rating that follows your results as you practice.",
-			"image": "/seo/practice-mate-in-one.jpg"
-		},
-		"/practice/mate-in-three": {
-			"title": "Mate in 3 chess puzzles",
-			"description": "Play the mating line move by move in positions from real games. One try per puzzle, with a rating that follows your results as you practice.",
-			"image": "/seo/practice-mate-in-three.jpg"
-		},
-		"/practice/tactics": {
-			"title": "Chess tactics practice",
-			"description": "Test your tactics with puzzles from real games: find the best move or play the winning line. One try each, and your rating follows your results.",
-			"image": "/seo/practice-tactics.jpg"
-		},
-		"/practice/look-ahead": {
-			"title": "Look ahead: chess calculation practice",
-			"description": "Practice calculating three moves ahead. Find every good line in real chess positions and meet your opponent’s best replies before you make your move.",
-			"image": "/seo/look-ahead.jpg"
-		},
-		"/practice/review": {
-			"title": "Chess puzzle review",
-			"description": "Missed chess puzzles come back after 1, 3 and 7 days, from every practice mode, plus the mistakes the engine finds in your own saved games.",
-			"image": "/seo/practice-review.jpg"
-		},
-		"/practice/threats": {
-			"title": "What’s the threat? Chess practice",
-			"description": "Spot what your opponent threatens in positions from real games, then find a move that stops it. Train the first question of every chess move.",
-			"image": "/seo/practice-threats.jpg"
-		},
-		"/practice/who-is-better": {
-			"title": "Who is better? Chess evaluation practice",
-			"description": "Judge quiet positions from real games: White better, equal or Black better. Then see the engine’s score and the main imbalance on the board.",
-			"image": "/seo/practice-who-is-better.jpg"
-		},
-		"/practice/spot-the-feature": {
-			"title": "Spot the feature: pawn structure practice",
-			"description": "Tap the isolated, doubled, backward and passed pawns, the outposts and the open files in positions from real chess games.",
-			"image": "/seo/practice-spot-the-feature.jpg"
-		},
-		"/practice/is-it-safe": {
-			"title": "Is it safe? Chess blunder-check practice",
-			"description": "A tempting capture or check from a real game: play it or not? If it fails, show the refutation. Train the blunder check before every move.",
-			"image": "/seo/practice-is-it-safe.jpg"
-		},
-		"/practice/see-it": {
-			"title": "See it in your head: chess visualization",
-			"description": "Read a few moves while the board stays still, then answer where the pieces stand. Chess visualization practice built from real games.",
-			"image": "/seo/practice-see-it.jpg"
-		},
-		"/practice/opening-moves": {
-			"title": "Chess opening principles practice",
-			"description": "Positions from moves 4 to 12 of real games where a player went wrong: find the move that follows the opening principles, or spot the mistake.",
-			"image": "/seo/practice-opening-moves.jpg"
-		},
-		"/practice/sound-sacrifice": {
-			"title": "Sound sacrifice? Chess practice",
-			"description": "Sacrifices from real games, checked by the engine: judge whether each one is sound, unsound or unclear, then play the critical reply.",
-			"image": "/seo/practice-sound-sacrifice.jpg"
-		},
-		"/practice/chess-basics": {
-			"title": "Chess basics quiz: moves, values and notation",
-			"description": "Multiple-choice questions for beginners: how each chess piece moves, what it is worth, and how moves are written, including Rad1, Nbd2 and R1a3.",
-			"image": "/seo/practice-chess-basics.jpg"
-		},
-		"/practice/endgames": {
-			"title": "Chess endgame technique practice",
-			"description": "Endgame puzzles from real games by type: pawn, rook, minor piece and queen endings, plus the stalemate traps in won positions.",
-			"image": "/seo/practice-endgames.jpg"
+			"title": "Medicine | Learn it, practise it, prove it",
+			"description": "An introduction to medicine in Ukrainian and English: 30 lessons on the human body, infections, tests, clinical thinking and first aid, with practice.",
+			"image": "/seo/cover.jpg"
 		},
 		"/theory": {
-			"title": "Chess theory lessons",
-			"description": "26 short chess lessons on how strong players think: openings, pawn structures, calculation, strategy, endgames and psychology, with practice on real positions.",
-			"image": "/seo/theory.jpg"
+			"title": "Medicine theories",
+			"description": "Explore all 30 Medicine theories across 15 topics, short and detailed.",
+			"image": "/seo/cover.jpg"
 		},
-		"/theory/chess-basics": {
-			"title": "Chess basics: how pieces move, piece values and notation",
-			"description": "A beginner’s chess lesson: how each piece moves, castling, en passant and promotion, what the pieces are worth, and how to write a game down in algebraic notation.",
-			"image": "/seo/theory-chess-basics.jpg"
-		},
-		"/theory/tournament-rules": {
-			"title": "Chess tournament rules: formats, clocks and tiebreaks",
-			"description": "How chess tournaments work: Swiss, round robin and knockout formats, Buchholz and other tiebreaks, time controls, touch-move, draw rules and fair play.",
-			"image": "/seo/theory-tournament-rules.jpg"
-		},
-		"/theory/opening-principles": {
-			"title": "Chess opening principles",
-			"description": "How to start a chess game well: control the center, develop your pieces, keep your king safe and know why each opening move is played.",
-			"image": "/seo/theory-opening-principles.jpg"
-		},
-		"/theory/pawn-structures": {
-			"title": "Chess pawn structures explained",
-			"description": "Isolated, doubled, backward and passed pawns and pawn chains: how the pawn structure points to the right plan in a chess game.",
-			"image": "/seo/theory-pawn-structures.jpg"
-		},
-		"/theory/ccto": {
-			"title": "CCTO: a method for finding chess moves",
-			"description": "Checks, captures, threats, optimization: a simple order for finding chess moves, with examples, common mistakes and five exercises.",
-			"image": "/seo/theory-ccto.jpg"
-		},
-		"/theory/decision-making": {
-			"title": "Making decisions in a chess game",
-			"description": "Spot the critical moments, choose what to calculate and manage your clock: a practical decision routine for every chess game you play.",
-			"image": "/seo/theory-decision-making.jpg"
-		},
-		"/theory/chess-psychology": {
-			"title": "Chess psychology and focus",
-			"description": "Play the position, not the rating: how to stay focused, recover after a mistake and keep a clear head in your chess games and tournaments.",
-			"image": "/seo/theory-chess-psychology.jpg"
-		},
-		"/theory/analyzing-your-games": {
-			"title": "How to analyze your own chess games",
-			"description": "Analyze your chess games before the engine, sort your mistakes by type and turn them into a personal training plan with a simple game journal.",
-			"image": "/seo/theory-analyzing-your-games.jpg"
-		},
-		"/theory/candidate-moves": {
-			"title": "Candidate moves in chess",
-			"description": "Before you calculate, list the two to four moves worth checking. Candidate moves and the tree of analysis, inspired by Alexander Kotov, with an example.",
-			"image": "/seo/theory-candidate-moves.jpg"
-		},
-		"/theory/explain-every-move": {
-			"title": "Explain every chess move",
-			"description": "A move teaches you something only when you can say why it was played. Learn to name the problem each move solves. Inspired by John Nunn.",
-			"image": "/seo/theory-explain-every-move.jpg"
-		},
-		"/theory/step-by-step-training": {
-			"title": "Learn chess tactics in small steps",
-			"description": "Master one tactical motif at a time: recognize it, apply it, then combine it with another. Inspired by Rob Brunia and Cor van Wijgerden.",
-			"image": "/seo/theory-step-by-step-training.jpg"
-		},
-		"/theory/structured-improvement": {
-			"title": "Study chess, then check yourself",
-			"description": "A training loop that works: one topic, one example, five puzzles without hints, then a review of every mistake. Inspired by Artur Yusupov.",
-			"image": "/seo/theory-structured-improvement.jpg"
-		},
-		"/theory/position-imbalances": {
-			"title": "Chess imbalances and planning",
-			"description": "Not every advantage is counted in pawns. Compare activity, pawn structure, open files and weak squares to find your plan. Inspired by Jeremy Silman.",
-			"image": "/seo/theory-position-imbalances.jpg"
-		},
-		"/theory/prophylaxis": {
-			"title": "Prophylaxis in chess",
-			"description": "Ask what your opponent wants, then take it away. Prophylactic thinking and active defense in chess, inspired by Tigran Petrosian.",
-			"image": "/seo/theory-prophylaxis.jpg"
-		},
-		"/theory/blockade-and-outposts": {
-			"title": "Blockades and outposts in chess",
-			"description": "Stop a weak pawn with a strong piece in front of it and give your knights secure outposts. Positional play inspired by Aron Nimzowitsch.",
-			"image": "/seo/theory-blockade-and-outposts.jpg"
-		},
-		"/theory/clear-endgame-thinking": {
-			"title": "Simplify to win chess endgames",
-			"description": "When you are ahead, the right trades make winning easier. Learn which exchanges help and which lead to a draw. Inspired by José Raúl Capablanca.",
-			"image": "/seo/theory-clear-endgame-thinking.jpg"
-		},
-		"/theory/practical-endgames": {
-			"title": "Chess endgame strategy: plan first",
-			"description": "In the endgame there is often no hurry: improve your king and pieces, create a second weakness, then strike. Inspired by Mikhail Shereshevsky.",
-			"image": "/seo/theory-practical-endgames.jpg"
-		},
-		"/theory/calculate-critical-lines": {
-			"title": "Calculate the critical line in chess",
-			"description": "Find the moment when one exact move decides the game, then calculate it to a clear position against the best defense. Inspired by Mark Dvoretsky.",
-			"image": "/seo/theory-calculate-critical-lines.jpg"
-		},
-		"/theory/initiative-and-sacrifice": {
-			"title": "Initiative and sacrifice in chess",
-			"description": "A beautiful sacrifice is not always a correct one. Name what you give up, what you get back and how the opponent defends. Inspired by Mikhail Tal.",
-			"image": "/seo/theory-initiative-and-sacrifice.jpg"
-		},
-		"/theory/board-visualization": {
-			"title": "Chess visualization training",
-			"description": "Hold the position in your head: short memorize, hide and check exercises that build the board vision you need to calculate. Inspired by János Flesch.",
-			"image": "/seo/theory-board-visualization.jpg"
-		},
-		"/theory/practical-improvement": {
-			"title": "Practical chess improvement",
-			"description": "Why many players stop improving, and a five-step training loop that turns your own mistakes into targeted practice. Inspired by IM Yevhenii Yelisieiev.",
-			"image": "/seo/theory-practical-improvement.jpg"
-		},
-		"/theory/strategic-plans": {
-			"title": "How to find a strategic plan in chess",
-			"description": "When no tactic is in sight, read the weak squares, piece activity, pawn breaks and trades, then pick a plan with a concrete first move.",
-			"image": "/seo/theory-strategic-plans.jpg"
-		},
-		"/theory/positions-without-hints": {
-			"title": "Find the best chess move without a hint",
-			"description": "Real games have no puzzle titles. Learn to tell whether a position needs attack, defense, a positional move or technique before you look for the move.",
-			"image": "/seo/theory-positions-without-hints.jpg"
-		},
-		"/theory/sacrifice-compensation": {
-			"title": "When is a chess sacrifice justified?",
-			"description": "Tactical, positional and speculative sacrifices: how to check that your compensation survives the best defense. Inspired by Andrei Volokitin.",
-			"image": "/seo/theory-sacrifice-compensation.jpg"
-		},
-		"/theory/piece-maneuvering": {
-			"title": "The art of maneuvering in chess",
-			"description": "Improve your worst piece with a real route: knight transfers, open diagonals, open files and a second weakness. Inspired by Adrian Mikhalchishin.",
-			"image": "/seo/theory-piece-maneuvering.jpg"
-		},
-		"/theory/calculation-discipline": {
-			"title": "Disciplined calculation in chess",
-			"description": "Choose candidates first, keep the board in your head accurate, check the strongest defense and judge the final position. Inspired by Mykhaylo Oleksiyenko.",
-			"image": "/seo/theory-calculation-discipline.jpg"
-		},
-		"/theory/stop-repeating-mistakes": {
-			"title": "How to stop repeating chess mistakes",
-			"description": "A five-step pre-move check, the usual causes of blunders and a simple loop to stop making the same chess mistakes. Inspired by Igor Smirnov.",
-			"image": "/seo/theory-stop-repeating-mistakes.jpg"
-		},
-		"/theory/italian-game": {
-			"title": "Italian Game: moves, plans and Légal’s Mate",
-			"description": "Learn the Italian Game: the first moves, the quiet Giuoco Pianissimo setup, plans for both sides and the trap known as Légal’s Mate.",
-			"image": "/seo/theory-italian-game.jpg"
-		},
-		"/theory/ruy-lopez": {
-			"title": "Ruy Lopez: moves, plans and Noah’s Ark Trap",
-			"description": "Learn the Ruy Lopez: the Closed main line, the Exchange Variation, plans for both sides and a classic trap to know.",
-			"image": "/seo/theory-ruy-lopez.jpg"
-		},
-		"/theory/scotch-game": {
-			"title": "Scotch Game: moves, plans and pitfalls",
-			"description": "Learn the Scotch Game: open the center at once, recapture with the knight and develop fast. Plans for both sides and mistakes to avoid.",
-			"image": "/seo/theory-scotch-game.jpg"
-		},
-		"/theory/sicilian-defense": {
-			"title": "Sicilian Defense: moves, plans and the Najdorf",
-			"description": "Learn the Sicilian Defense: the Open Sicilian, the Najdorf move, plans for both sides and why grabbing pawns early is dangerous.",
-			"image": "/seo/theory-sicilian-defense.jpg"
-		},
-		"/theory/french-defense": {
-			"title": "French Defense: moves, plans and the bad bishop",
-			"description": "Learn the French Defense: the pawn chain, attacking d4 with ...c5, freeing the c8-bishop and plans for both sides.",
-			"image": "/seo/theory-french-defense.jpg"
-		},
-		"/theory/caro-kann-defense": {
-			"title": "Caro-Kann Defense: moves, plans and a trap",
-			"description": "Learn the Caro-Kann Defense: develop the light-squared bishop first, keep a solid structure and avoid the Nd6 mate trap.",
-			"image": "/seo/theory-caro-kann-defense.jpg"
-		},
-		"/theory/queens-gambit": {
-			"title": "Queen’s Gambit: moves, plans and the Elephant Trap",
-			"description": "Learn the Queen’s Gambit: why it is not a real gambit, the main line, plans for both sides and the Elephant Trap.",
-			"image": "/seo/theory-queens-gambit.jpg"
-		},
-		"/theory/london-system": {
-			"title": "London System: moves, plans and the b2 pitfall",
-			"description": "Learn the London System: the bishop-first setup with e3, c3, Nbd2 and Bd3, plans for both sides and how to defend b2.",
-			"image": "/seo/theory-london-system.jpg"
-		},
-		"/theory/kings-indian-defense": {
-			"title": "King’s Indian Defense: moves, plans and the pawn race",
-			"description": "Learn the King’s Indian Defense: let White build a big center, then attack it with ...e5 and ...f5. Plans for both sides.",
-			"image": "/seo/theory-kings-indian-defense.jpg"
-		},
-		"/theory/english-opening": {
-			"title": "English Opening: moves, plans and the d4 square",
-			"description": "Learn the English Opening: control d5 from the side, fianchetto the bishop, plans for both sides and the d4 pitfall.",
-			"image": "/seo/theory-english-opening.jpg"
-		},
-		"/theory/how-openings-work": {
-			"title": "How chess openings work: names, families and ECO codes",
-			"description": "What a chess opening is, how openings get their names, what the ECO codes A to E mean and how to choose your first openings.",
-			"image": "/seo/theory-how-openings-work.jpg"
-		},
-		"/theory/vienna-game": {
-			"title": "Vienna Game: moves, plans and the f4 break",
-			"description": "Learn the Vienna Game and the Vienna Gambit: the first moves, plans for both sides and why taking on f4 is risky.",
-			"image": "/seo/theory-vienna-game.jpg"
-		},
-		"/theory/kings-gambit": {
-			"title": "King’s Gambit: moves, plans and the Muzio idea",
-			"description": "Learn the King’s Gambit: offer the f-pawn, develop fast and attack. Plans for both sides and how Black can decline.",
-			"image": "/seo/theory-kings-gambit.jpg"
-		},
-		"/theory/pirc-defense": {
-			"title": "Pirc and Modern Defense: moves, plans and the Austrian Attack",
-			"description": "Learn the Pirc and Modern Defense: let White build the center, put the bishop on g7 and strike with ...e5 or ...c5.",
-			"image": "/seo/theory-pirc-defense.jpg"
-		},
-		"/theory/scandinavian-defense": {
-			"title": "Scandinavian Defense: moves, plans and the early queen",
-			"description": "Learn the Scandinavian Defense: take the center at once, move the queen with care and develop the light-squared bishop.",
-			"image": "/seo/theory-scandinavian-defense.jpg"
-		},
-		"/theory/slav-defense": {
-			"title": "Slav Defense: moves, plans and the Semi-Slav",
-			"description": "Learn the Slav Defense: defend d5 with ...c6, bring out the c8-bishop first and be ready to give the pawn back.",
-			"image": "/seo/theory-slav-defense.jpg"
-		},
-		"/theory/nimzo-indian-defense": {
-			"title": "Nimzo-Indian Defense: moves, plans and the bishop pair",
-			"description": "Learn the Nimzo-Indian Defense: pin the knight on c3, control e4 and know when to trade on c3 to double White’s pawns.",
-			"image": "/seo/theory-nimzo-indian-defense.jpg"
-		},
-		"/library": {
-			"title": "Learning library",
-			"description": "Explore your Medicine learning library.",
-			"image": "/seo/library-hub.jpg"
-		},
-		"/library/board": {
-			"title": "Chess analysis board",
-			"description": "Analyze chess positions and games with Stockfish. Set up a board or paste a PGN, pick your candidate moves and compare them with the engine.",
-			"image": "/seo/library-board.jpg"
-		},
-		"/library/games": {
-			"title": "Chess games to study and solve",
-			"description": "Browse real chess games by theme, level, opening and training focus. Replay each game, study its ideas and solve the key positions along the way.",
-			"image": "/seo/games.jpg"
-		},
-		"/library/games/:id": {
-			"title": "Chess game replay and training",
-			"description": "Replay a real chess game move by move. Explore its critical positions, compare candidate moves and practice finding the best continuation.",
-			"image": "/seo/game.jpg"
-		},
-		"/library/saved": {
-			"title": "My saved chess games",
-			"description": "Return to your saved chess games and positions. Review your analysis and continue studying in your personal Chess training library.",
-			"image": "/seo/my-games.jpg",
+		"/theory/print/short": {
+			"title": "Print short Medicine theories",
 			"robots": "noindex, nofollow"
+		},
+		"/theory/print/full": {
+			"title": "Print full Medicine theories",
+			"robots": "noindex, nofollow"
+		},
+		"/practice": {
+			"title": "Medicine practice",
+			"description": "Medicine questions on every lesson, checked instantly, with a rating that follows your progress.",
+			"image": "/seo/cover.jpg"
+		},
+		"/climb": {
+			"title": "Medicine climb",
+			"description": "Medicine questions matched to your rank: answer one and you climb, miss one and you drop.",
+			"image": "/seo/cover.jpg"
+		},
+		"/world": {
+			"title": "Medicine World",
+			"description": "Walk through a hall with a room for every topic: read the theories and answer questions at the tables.",
+			"image": "/seo/cover.jpg"
 		},
 		"/privacy": {
 			"title": "Privacy policy",
-			"description": "Learn how Medicine handles account information and learning data.",
-			"image": "/seo/privacy.jpg"
+			"description": "How Medicine handles account information and study progress.",
+			"image": "/seo/cover.jpg"
 		},
 		"/support": {
 			"title": "Support",
-			"description": "Contact the Medicine team for help with the learning platform.",
-			"image": "/seo/support.jpg"
+			"description": "Contact the Medicine learning platform team.",
+			"image": "/seo/cover.jpg"
 		},
 		"/licenses": {
 			"title": "Licenses and credits",
-			"description": "Software licenses and acknowledgements for Medicine.",
-			"image": "/seo/licenses.jpg"
-		},
-		"/classes": {
-			"title": "Your classes",
-			"description": "View your learning groups and class schedule.",
-			"image": "/seo/class.jpg",
-			"robots": "noindex, nofollow"
-		},
-		"/class": {
-			"title": "Class details",
-			"description": "View your class schedule and members.",
-			"image": "/seo/class-detail.jpg",
-			"robots": "noindex, nofollow"
-		},
-		"/lesson": {
-			"title": "Live lesson",
-			"description": "Join your group for a shared learning session.",
-			"image": "/seo/lesson.jpg",
-			"robots": "noindex, nofollow"
-		},
-		"/class/create": {
-			"title": "Plan a class",
-			"description": "Set up a class and choose a learning schedule.",
-			"image": "/seo/class-create.jpg",
-			"robots": "noindex, nofollow"
+			"description": "Software licenses and credits for Medicine.",
+			"image": "/seo/cover.jpg"
 		},
 		"/sign-in": {
 			"title": "Sign in",
-			"description": "Sign in to your Medicine learning account.",
-			"image": "/seo/sign-in.jpg",
-			"robots": "noindex, nofollow"
+			"robots": "noindex, nofollow",
+			"image": "/seo/cover.jpg"
 		},
 		"/profile": {
-			"title": "Your learning profile",
-			"description": "Manage your Medicine account and learning preferences.",
-			"image": "/seo/profile.jpg",
-			"robots": "noindex, nofollow"
+			"title": "Your Medicine profile",
+			"robots": "noindex, nofollow",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/001-how-the-body-is-organized": {
+			"title": "How the body is organized",
+			"description": "The human body is built in levels: cells form tissues, tissues form organs, organs work together as organ systems, and the systems make up one organism. There are four main types o",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/004-homeostasis-and-feedback": {
+			"title": "Homeostasis and feedback",
+			"description": "Homeostasis is the ability of the body to keep its internal environment within fairly narrow limits although conditions change. It works mostly through negative feedback: a change ",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/006-medical-terms-and-their-parts": {
+			"title": "Medical terms and their parts",
+			"description": "Many medical words are built from Greek and Latin parts. The root names an organ or a thing, a prefix adds how much, how fast or where, and a suffix often says what is happening. I",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/011-blood-and-what-it-does": {
+			"title": "Blood and what it does",
+			"description": "Blood is a liquid connective tissue made of plasma and formed elements: red blood cells, white blood cells and platelets. Red cells carry oxygen, white cells protect the body, and ",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/014-the-heart-and-the-cardiac-cycle": {
+			"title": "The heart and the cardiac cycle",
+			"description": "The heart is a muscular pump with four chambers: two atria and two ventricles. Valves let the blood move in one direction only. The right half sends blood to the lungs, and the lef",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/017-blood-vessels-and-blood-pressure": {
+			"title": "Blood vessels and blood pressure",
+			"description": "Blood flows through three main kinds of vessels: arteries carry it away from the heart, capillaries exchange substances with tissues, and veins bring it back. Blood pressure is the",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/027-breathing-and-gas-exchange": {
+			"title": "Breathing and gas exchange",
+			"description": "Breathing moves air into and out of the lungs, and gas exchange in the alveoli passes oxygen into the blood and takes carbon dioxide out of it. Air enters when the diaphragm and th",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/037-digestion-the-path-of-food": {
+			"title": "Digestion: the path of food",
+			"description": "Digestion breaks food down into small molecules that can pass into the blood and lymph. Food travels through the mouth, pharynx, esophagus, stomach, small intestine and large intes",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/051-kidneys-and-urine": {
+			"title": "Kidneys and urine",
+			"description": "The kidneys clean the blood of waste products and keep the right amount of water and salts in the body. Their working unit is the nephron, where urine forms in three processes: fil",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/061-the-skeleton-and-joints": {
+			"title": "The skeleton and joints",
+			"description": "The skeleton supports the body, protects organs and, together with muscles, lets us move. An adult has about 206 bones, connected by joints of different mobility. For example, the ",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/065-muscles-and-movement": {
+			"title": "Muscles and movement",
+			"description": "Muscles are organs and tissues that can contract, that is, develop a pull. There are three types of muscle tissue: skeletal, smooth and cardiac. Skeletal muscles move the bones and",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/075-the-neuron-and-the-reflex-arc": {
+			"title": "The neuron and the reflex arc",
+			"description": "A neuron is a nerve cell that receives, carries and passes on signals. It has a cell body, short branching dendrites and one long process, the axon. A reflex is the body’s response",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/079-the-brain-and-its-parts": {
+			"title": "The brain and its parts",
+			"description": "The brain lies inside the skull and controls the work of the whole body. Its main parts are the brainstem, the cerebellum, the diencephalon and the two cerebral hemispheres. Each p",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/095-hormones-and-endocrine-glands": {
+			"title": "Hormones and endocrine glands",
+			"description": "Hormones are biologically active substances that cells and glands release into the blood to control the work of organs. A hormone travels all over the body but acts only on cells t",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/107-innate-and-adaptive-immunity": {
+			"title": "Innate and adaptive immunity",
+			"description": "Immunity is the ability of the body to defend itself against pathogens and foreign substances. Innate immunity works from birth, acts fast and responds in a similar way to many thr",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/111-how-vaccines-work": {
+			"title": "How vaccines work",
+			"description": "A vaccine shows the immune system a safe version of a pathogen, a part of it or instructions for making such a part. The body produces antibodies and memory cells, although the per",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/121-bacteria-viruses-fungi-and-parasites": {
+			"title": "Bacteria, viruses, fungi and parasites",
+			"description": "Infections are caused by different pathogens. A bacterium is a single cell without a nucleus. A virus is not a cell: it multiplies only inside a living cell. Fungi are organisms wh",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/125-how-infections-spread": {
+			"title": "How infections spread",
+			"description": "For an infection to spread, three links are needed: a source of the pathogen, a route of transmission and a susceptible person, one who has no sufficient protection. If one link is",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/129-antibiotics-and-resistance": {
+			"title": "Antibiotics and resistance",
+			"description": "Antibiotics are medicines that kill bacteria or stop them from multiplying. They act on structures and processes of a bacterial cell, such as its cell wall or ribosomes. A virus ha",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/141-inflammation-and-fever": {
+			"title": "Inflammation and fever",
+			"description": "Inflammation is a protective response of tissue to damage or infection. It has five classic signs: redness, swelling, heat, pain and loss of function. Vessels widen, fluid and whit",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/145-atherosclerosis-heart-attack-and-stroke": {
+			"title": "Atherosclerosis, heart attack and stroke",
+			"description": "Atherosclerosis is a slow change in the wall of an artery: deposits called plaques build up and narrow the vessel. If a blood clot forms on a damaged plaque, blood may stop flowing",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/149-diabetes": {
+			"title": "Diabetes",
+			"description": "Diabetes is a disease in which the level of glucose in the blood stays too high, because the body makes too little insulin or its cells respond poorly to it. Insulin is the hormone",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/159-how-medicines-work": {
+			"title": "How medicines work",
+			"description": "A medicine contains an active substance that changes the work of cells or acts on microbes. The effect depends on the dose, on the way the medicine gets into the body and on how fa",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/171-vital-signs": {
+			"title": "Vital signs",
+			"description": "Vital signs are measurements that show how the basic functions of the body are working: pulse, breathing rate, blood pressure, temperature and oxygen saturation of the blood. In a ",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/175-reading-blood-and-urine-tests": {
+			"title": "Reading blood and urine tests",
+			"description": "A test result is compared with the reference range: the limits within which most healthy people of a certain group fall. A value outside them does not yet mean disease, and a value",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/178-clinical-thinking-from-symptom-to-diagnosis": {
+			"title": "Clinical thinking: from symptom to diagnosis",
+			"description": "Clinical thinking is the path from a patient’s complaint to a well founded conclusion about its cause. A doctor listens, asks about the history, examines, lists the possible causes",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/185-first-steps-at-the-scene": {
+			"title": "First steps at the scene",
+			"description": "First aid at the scene begins with safety, not with touching the casualty. Then you check whether the person responds, and if not, whether they are breathing normally, taking no mo",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/187-cpr-and-the-defibrillator": {
+			"title": "CPR and the defibrillator",
+			"description": "When an adult does not respond and is not breathing normally, call 103 or 112 and start cardiopulmonary resuscitation: 30 compressions in the middle of the chest, 5 to 6 cm deep, a",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/190-severe-bleeding-pressure-packing-tourniquet": {
+			"title": "Severe bleeding: pressure, packing, tourniquet",
+			"description": "Severe external bleeding can cost a life within minutes, so act at once. Check safety, call for help, then press hard on the wound. On a limb, apply a pressure dressing, and if blo",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/196-burns-heat-stroke-and-hypothermia": {
+			"title": "Burns, heat stroke and hypothermia",
+			"description": "Burns, heat stroke and hypothermia are harm caused by high or low temperature. First make the place safe and stop the heat or the cold, and call 103 or 112. A small burn is cooled ",
+			"image": "/seo/cover.jpg"
 		}
 	}
 }
