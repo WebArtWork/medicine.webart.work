@@ -1,74 +1,76 @@
 {
 	"_id": "",
-	"logo": "/logo.svg",
-	"name": "Medicine",
-	"title": "Medicine | Learn it, practise it, prove it",
-	"description": "An introduction to medicine in Ukrainian and English: 30 lessons on the human body, infections, tests, clinical thinking and first aid, with practice.",
+	"logo": "/logo.png",
+	"name": "Медицина",
+	"title": "Медицина | Вивчайте й практикуйтеся",
+	"description": "Вступ до медицини українською та англійською. Уроки про організм людини, обстеження, клінічне мислення й першу допомогу.",
 	"siteUrl": "https://medicine.webart.work",
-	"image": "https://medicine.webart.work/logo.svg",
+	"image": "https://medicine.webart.work/logo.png",
 	"defaultSeo": {
-		"title": "Medicine | Learn it, practise it, prove it",
-		"description": "An introduction to medicine in Ukrainian and English: 30 lessons on the human body, infections, tests, clinical thinking and first aid, with practice.",
+		"title": "Медицина | Вивчайте й практикуйтеся",
+		"description": "Вступ до медицини українською та англійською. Уроки про організм людини, обстеження, клінічне мислення й першу допомогу.",
 		"image": "/seo/cover.jpg"
 	},
 	"pageSeo": {
 		"/": {
-			"title": "Medicine | Learn it, practise it, prove it",
-			"description": "An introduction to medicine in Ukrainian and English: 30 lessons on the human body, infections, tests, clinical thinking and first aid, with practice.",
+			"title": "Медицина | Вивчайте й практикуйтеся",
+			"description": "Вступ до медицини українською та англійською. Уроки про організм людини, обстеження, клінічне мислення й першу допомогу.",
 			"image": "/seo/cover.jpg"
 		},
 		"/theory": {
-			"title": "Medicine theories",
-			"description": "Explore all 30 Medicine theories across 15 topics, short and detailed.",
-			"image": "/seo/cover.jpg"
+			"title": "Теорії з медицини",
+			"description": "Короткі й докладні уроки про організм людини та основи медицини.",
+			"image": "/seo/theory.jpg"
 		},
 		"/theory/print/short": {
-			"title": "Print short Medicine theories",
-			"robots": "noindex, nofollow"
+			"title": "Короткі теорії з медицини",
+			"robots": "noindex, nofollow",
+			"image": "/seo/theory.jpg"
 		},
 		"/theory/print/full": {
-			"title": "Print full Medicine theories",
-			"robots": "noindex, nofollow"
+			"title": "Повні теорії з медицини",
+			"robots": "noindex, nofollow",
+			"image": "/seo/theory.jpg"
 		},
 		"/practice": {
-			"title": "Medicine practice",
-			"description": "Medicine questions on every lesson, checked instantly, with a rating that follows your progress.",
-			"image": "/seo/cover.jpg"
+			"title": "Практика з медицини",
+			"description": "Відповідайте на навчальні запитання з основ медицини й одразу отримуйте результат.",
+			"image": "/seo/practice.jpg"
 		},
 		"/climb": {
-			"title": "Medicine climb",
-			"description": "Medicine questions matched to your rank: answer one and you climb, miss one and you drop.",
-			"image": "/seo/cover.jpg"
+			"title": "Сходження",
+			"description": "Відповідайте на запитання відповідно до свого рейтингу.",
+			"image": "/seo/climb.jpg"
 		},
 		"/world": {
-			"title": "Medicine World",
-			"description": "Walk through a hall with a room for every topic: read the theories and answer questions at the tables.",
-			"image": "/seo/cover.jpg"
+			"title": "Світ медицини",
+			"description": "Відвідуйте тематичні зали, читайте теорії та відповідайте на запитання.",
+			"image": "/seo/world.jpg"
 		},
 		"/privacy": {
-			"title": "Privacy policy",
-			"description": "How Medicine handles account information and study progress.",
-			"image": "/seo/cover.jpg"
+			"title": "Політика конфіденційності",
+			"description": "Як платформа обробляє дані облікового запису й навчального прогресу.",
+			"image": "/seo/privacy.jpg"
 		},
 		"/support": {
-			"title": "Support",
-			"description": "Contact the Medicine learning platform team.",
-			"image": "/seo/cover.jpg"
+			"title": "Підтримка",
+			"description": "Зв’яжіться з командою навчальної платформи.",
+			"image": "/seo/support.jpg"
 		},
 		"/licenses": {
-			"title": "Licenses and credits",
-			"description": "Software licenses and credits for Medicine.",
-			"image": "/seo/cover.jpg"
+			"title": "Ліцензії та подяки",
+			"description": "Ліцензії програмного забезпечення та подяки авторам.",
+			"image": "/seo/licenses.jpg"
 		},
 		"/sign-in": {
-			"title": "Sign in",
+			"title": "Увійти",
 			"robots": "noindex, nofollow",
-			"image": "/seo/cover.jpg"
+			"image": "/seo/sign-in.jpg"
 		},
 		"/profile": {
-			"title": "Your Medicine profile",
+			"title": "Ваш профіль",
 			"robots": "noindex, nofollow",
-			"image": "/seo/cover.jpg"
+			"image": "/seo/profile.jpg"
 		},
 		"/theory/001-how-the-body-is-organized": {
 			"title": "How the body is organized",
